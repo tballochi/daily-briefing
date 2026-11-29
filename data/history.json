@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "shattered.io/meta-stock-779-82-high-muse-ai-2026",
-      "title_key": "meta stock hits $779.82 high as muse ai ships",
-      "url": "https://shattered.io/meta-stock-779-82-high-muse-ai-2026",
-      "title": "Meta Stock Hits $779.82 High as Muse AI Ships",
-      "date": "2026-09-30T06:05:33.625559"
-    },
-    {
-      "url_key": "breakbulk.news/cma-cgm-selects-6-startups-for-shipping-logistics-and-ai-pilot-projects",
-      "title_key": "cma cgm selects 6 startups for shipping, logistics and ai pilot projects",
-      "url": "https://breakbulk.news/cma-cgm-selects-6-startups-for-shipping-logistics-and-ai-pilot-projects",
-      "title": "CMA CGM selects 6 startups for shipping, logistics and AI pilot projects",
-      "date": "2026-09-30T06:05:33.625559"
-    },
-    {
-      "url_key": "markets.businessinsider.com/news/stocks/avenirr-prepares-ai-business-platform-for-december-2026-launch-1036570943",
-      "title_key": "avenirr prepares ai business platform for december 2026 launch | markets insider",
-      "url": "https://markets.businessinsider.com/news/stocks/avenirr-prepares-ai-business-platform-for-december-2026-launch-1036570943",
-      "title": "Avenirr Prepares AI Business Platform for December 2026 Launch | Markets Insider",
-      "date": "2026-09-30T06:05:33.625559"
-    },
-    {
       "url_key": "theinference.org/article/mistral-s-3-billion-week-small-cheques-for-software-a-blank-one-for-compute",
       "title_key": "mistral's €3 billion week: small cheques for software, a blank one for compute · the inference",
       "url": "https://theinference.org/article/mistral-s-3-billion-week-small-cheques-for-software-a-blank-one-for-compute",
@@ -1259,13 +1238,30 @@
       "url": "https://www.facebook.com/groups/1115522112568801/posts/2379540052833661",
       "title": "الفارس للإستيراد والتصدير والشحن والتخليص الجمركى on Facebook: \"🚢 CMA CGM Introduces a $500 Overweight Surcharge on Shipments from the Gulf CMA CGM has announced an…\"",
       "date": "2026-11-28T07:04:09.789236"
+    },
+    {
+      "url_key": "releasebot.io/updates/openai",
+      "title_key": "openai release notes - november 2026 latest updates - releasebot",
+      "url": "https://releasebot.io/updates/openai",
+      "title": "OpenAI Release Notes - November 2026 Latest Updates - Releasebot",
+      "date": "2026-11-29T07:04:13.982407"
+    },
+    {
+      "url_key": "benchlm.ai/models/gemini-4-neon",
+      "title_key": "gemini 4 neon benchmarks, pricing & speed (november 2026)",
+      "url": "https://benchlm.ai/models/gemini-4-neon",
+      "title": "Gemini 4 Neon Benchmarks, Pricing & Speed (November 2026)",
+      "date": "2026-11-29T07:04:13.982407"
+    },
+    {
+      "url_key": "frontierrounds.com/organization/mistral",
+      "title_key": "mistral ai funding: investors, open models & infrastructure | frontier rounds",
+      "url": "https://frontierrounds.com/organization/mistral",
+      "title": "Mistral AI Funding: Investors, Open Models & Infrastructure | Frontier Rounds",
+      "date": "2026-11-29T07:04:13.982407"
     }
   ],
   "words": [
-    {
-      "word": "memoization",
-      "date": "2026-10-15T06:02:51.709663"
-    },
     {
       "word": "garbage collection",
       "date": "2026-10-16T06:06:58.172140"
@@ -1441,14 +1437,13 @@
     {
       "word": "sharding",
       "date": "2026-11-28T07:04:09.789236"
+    },
+    {
+      "word": "tensor decomposition",
+      "date": "2026-11-29T07:04:13.982407"
     }
   ],
   "quotes": [
-    {
-      "text": "Innovation distinguishes between a leader and a follower.",
-      "author": "Steve Jobs",
-      "date": "2026-10-15T06:02:51.709663"
-    },
     {
       "text": "The most profound technologies are those that disappear.",
       "author": "Kevin Kelly",
@@ -1668,7 +1663,12 @@
       "text": "Software is a great combination of artistry and engineering.",
       "author": "Bill Gates",
       "date": "2026-11-28T07:04:09.789236"
+    },
+    {
+      "text": "Innovation distinguishes between a leader and a follower.",
+      "author": "Steve Jobs",
+      "date": "2026-11-29T07:04:13.982407"
     }
   ],
-  "last_sent_date": "2026-11-28"
+  "last_sent_date": "2026-11-29"
 }
