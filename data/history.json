@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "theinference.org/article/mistral-s-3-billion-week-small-cheques-for-software-a-blank-one-for-compute",
-      "title_key": "mistral's €3 billion week: small cheques for software, a blank one for compute · the inference",
-      "url": "https://theinference.org/article/mistral-s-3-billion-week-small-cheques-for-software-a-blank-one-for-compute",
-      "title": "Mistral's €3 Billion Week: Small Cheques for Software, a Blank One for Compute · The Inference",
-      "date": "2026-10-01T06:02:41.877376"
-    },
-    {
-      "url_key": "forbes.com/sites/jonmarkman/2026/09/29/openai-calls-off-gpt-61-astras-october-launch-over-safety-concerns",
-      "title_key": "openai calls off gpt-6.1 astra's october launch over safety concerns",
-      "url": "https://www.forbes.com/sites/jonmarkman/2026/09/29/openai-calls-off-gpt-61-astras-october-launch-over-safety-concerns",
-      "title": "OpenAI Calls Off GPT-6.1 Astra's October Launch Over Safety Concerns",
-      "date": "2026-10-01T06:02:41.877376"
-    },
-    {
-      "url_key": "tech-insider.org/gemini-4-google-launch-deepmind-post-training-2026",
-      "title_key": "gemini 4 nears launch as google trails rivals [2026]",
-      "url": "https://tech-insider.org/gemini-4-google-launch-deepmind-post-training-2026",
-      "title": "Gemini 4 Nears Launch as Google Trails Rivals [2026]",
-      "date": "2026-10-01T06:02:41.877376"
-    },
-    {
       "url_key": "x.com/gfbombassei/status/2105682183717281873",
       "title_key": "giorgio bombassei",
       "url": "https://x.com/GFBombassei/status/2105682183717281873",
@@ -1259,13 +1238,30 @@
       "url": "https://frontierrounds.com/organization/mistral",
       "title": "Mistral AI Funding: Investors, Open Models & Infrastructure | Frontier Rounds",
       "date": "2026-11-29T07:04:13.982407"
+    },
+    {
+      "url_key": "linkedin.com/pulse/china-remains-essential-cma-cgm-plans-its-next-phase-asian-chen-%e9%99%88%e6%b4%8b--ggcjc",
+      "title_key": "“china remains essential” as cma cgm plans its next phase of asian growth",
+      "url": "https://www.linkedin.com/pulse/china-remains-essential-cma-cgm-plans-its-next-phase-asian-chen-%E9%99%88%E6%B4%8B--ggcjc",
+      "title": "“China Remains Essential” as CMA CGM Plans Its Next Phase of Asian Growth",
+      "date": "2026-11-30T07:07:04.988742"
+    },
+    {
+      "url_key": "bairdmaritime.com/shipping/dry-cargo/pcc-pctc/cma-cgm-buys-car-carriers",
+      "title_key": "cma cgm buys first car carriers from eastern pacific shipping",
+      "url": "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/cma-cgm-buys-car-carriers",
+      "title": "CMA CGM buys first car carriers from Eastern Pacific Shipping",
+      "date": "2026-11-30T07:07:04.988742"
+    },
+    {
+      "url_key": "container-mag.com/article/saad-cma-cgm-will-not-reach-2050-decarbonisation-targets-in--1c04zq6e",
+      "title_key": "saadé: cma cgm will not reach 2050 decarbonisation targets \"in the current circumstances\" | container management",
+      "url": "https://container-mag.com/article/saad-cma-cgm-will-not-reach-2050-decarbonisation-targets-in--1c04zq6e",
+      "title": "Saadé: CMA CGM will not reach 2050 decarbonisation targets \"in the current circumstances\" | Container Management",
+      "date": "2026-11-30T07:07:04.988742"
     }
   ],
   "words": [
-    {
-      "word": "garbage collection",
-      "date": "2026-10-16T06:06:58.172140"
-    },
     {
       "word": "protobuf",
       "date": "2026-10-17T06:06:46.698901"
@@ -1441,14 +1437,13 @@
     {
       "word": "tensor decomposition",
       "date": "2026-11-29T07:04:13.982407"
+    },
+    {
+      "word": "sidecar pattern",
+      "date": "2026-11-30T07:07:04.988742"
     }
   ],
   "quotes": [
-    {
-      "text": "The most profound technologies are those that disappear.",
-      "author": "Kevin Kelly",
-      "date": "2026-10-16T06:06:58.172140"
-    },
     {
       "text": "The only way to do great work is to love what you do.",
       "author": "Steve Jobs",
@@ -1668,7 +1663,12 @@
       "text": "Innovation distinguishes between a leader and a follower.",
       "author": "Steve Jobs",
       "date": "2026-11-29T07:04:13.982407"
+    },
+    {
+      "text": "Computers are like a bicycle for our minds.",
+      "author": "Steve Jobs",
+      "date": "2026-11-30T07:07:04.988742"
     }
   ],
-  "last_sent_date": "2026-11-29"
+  "last_sent_date": "2026-11-30"
 }
