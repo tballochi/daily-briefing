@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "x.com/gfbombassei/status/2105682183717281873",
-      "title_key": "giorgio bombassei",
-      "url": "https://x.com/GFBombassei/status/2105682183717281873",
-      "title": "Giorgio Bombassei",
-      "date": "2026-10-02T06:05:38.370584"
-    },
-    {
-      "url_key": "instagram.com/p/ddvv-_kenk8",
-      "title_key": "great opportunity in france.",
-      "url": "https://www.instagram.com/p/Ddvv-_KEnK8",
-      "title": "Great opportunity in France.",
-      "date": "2026-10-02T06:05:38.370584"
-    },
-    {
-      "url_key": "instagram.com/reel/dd6q-bzss4x",
-      "title_key": "souveraineté européenne ou illusion ? 🇪🇺🤖 mistral a levé ...",
-      "url": "https://www.instagram.com/reel/Dd6q-BZss4x",
-      "title": "Souveraineté européenne ou illusion ? 🇪🇺🤖 Mistral a levé ...",
-      "date": "2026-10-02T06:05:38.370584"
-    },
-    {
       "url_key": "andela.com/publication/the-engine-room-of-maritime-ai-is-understaffed",
       "title_key": "the engine room of maritime ai is understaffed",
       "url": "https://www.andela.com/publication/the-engine-room-of-maritime-ai-is-understaffed",
@@ -1259,13 +1238,30 @@
       "url": "https://container-mag.com/article/saad-cma-cgm-will-not-reach-2050-decarbonisation-targets-in--1c04zq6e",
       "title": "Saadé: CMA CGM will not reach 2050 decarbonisation targets \"in the current circumstances\" | Container Management",
       "date": "2026-11-30T07:07:04.988742"
+    },
+    {
+      "url_key": "youtube.com/watch",
+      "title_key": "mistral studio launches new ai agents as openai kills its own",
+      "url": "https://www.youtube.com/watch?v=kDPddHxL4Kk",
+      "title": "Mistral Studio Launches New AI Agents As OpenAI Kills Its Own",
+      "date": "2026-12-01T07:07:30.873703"
+    },
+    {
+      "url_key": "case-studies.ai/case-studies/supply-chain-and-logistics/sc-049-cargo-release-check-automation-cma-cgm",
+      "title_key": "cma cgm automates cargo release checks with mistral ai",
+      "url": "https://case-studies.ai/case-studies/supply-chain-and-logistics/SC-049-cargo-release-check-automation-cma-cgm",
+      "title": "CMA CGM automates cargo release checks with Mistral AI",
+      "date": "2026-12-01T07:07:30.873703"
+    },
+    {
+      "url_key": "facebook.com/clevercreatorai/posts/-a-ship-held-at-port-nineteen-days-before-peak-what-runs-out-first-drop-the-file/122245052492278580",
+      "title_key": "🚢 a ship held at port nineteen days before peak. what runs out first? ⚡ drop the files into chattermate.ai: auto picks the model, it finds the 37 skus at risk, searches routes with sources, and drafts",
+      "url": "https://www.facebook.com/clevercreatorai/posts/-a-ship-held-at-port-nineteen-days-before-peak-what-runs-out-first-drop-the-file/122245052492278580",
+      "title": "🚢 A ship held at port nineteen days before peak. What runs out first? ⚡ Drop the files into ChatterMate.Ai: Auto picks the model, it finds the 37 SKUs at risk, searches routes with sources, and drafts",
+      "date": "2026-12-01T07:07:30.873703"
     }
   ],
   "words": [
-    {
-      "word": "protobuf",
-      "date": "2026-10-17T06:06:46.698901"
-    },
     {
       "word": "cold boot attack",
       "date": "2026-10-18T06:06:44.903160"
@@ -1441,14 +1437,13 @@
     {
       "word": "sidecar pattern",
       "date": "2026-11-30T07:07:04.988742"
+    },
+    {
+      "word": "memoization",
+      "date": "2026-12-01T07:07:30.873703"
     }
   ],
   "quotes": [
-    {
-      "text": "The only way to do great work is to love what you do.",
-      "author": "Steve Jobs",
-      "date": "2026-10-17T06:06:46.698901"
-    },
     {
       "text": "Done is better than perfect.",
       "author": "Sheryl Sandberg",
@@ -1668,7 +1663,12 @@
       "text": "Computers are like a bicycle for our minds.",
       "author": "Steve Jobs",
       "date": "2026-11-30T07:07:04.988742"
+    },
+    {
+      "text": "The Web is more a social creation than a technical one.",
+      "author": "Tim Berners-Lee",
+      "date": "2026-12-01T07:07:30.873703"
     }
   ],
-  "last_sent_date": "2026-11-30"
+  "last_sent_date": "2026-12-01"
 }
