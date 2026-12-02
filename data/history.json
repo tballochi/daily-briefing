@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "andela.com/publication/the-engine-room-of-maritime-ai-is-understaffed",
-      "title_key": "the engine room of maritime ai is understaffed",
-      "url": "https://www.andela.com/publication/the-engine-room-of-maritime-ai-is-understaffed",
-      "title": "The engine room of Maritime AI is understaffed",
-      "date": "2026-10-03T06:05:06.210590"
-    },
-    {
-      "url_key": "9to5google.com/2026/09/28/openai-cancels-gpt-6-1-astra-release-over-misbehavior-safety-concerns",
-      "title_key": "openai cancels gpt-6.1 astra over safety concerns",
-      "url": "https://9to5google.com/2026/09/28/openai-cancels-gpt-6-1-astra-release-over-misbehavior-safety-concerns",
-      "title": "OpenAI cancels GPT-6.1 Astra over safety concerns",
-      "date": "2026-10-03T06:05:06.210590"
-    },
-    {
-      "url_key": "app.dealroom.co/news/note/google-deepmind-unveils-gemini-4-argon-its-new-frontier-model",
-      "title_key": "dealroom.co | google deepmind unveils gemini 4 argon, its new frontier model",
-      "url": "https://app.dealroom.co/news/note/google-deepmind-unveils-gemini-4-argon-its-new-frontier-model",
-      "title": "Dealroom.co | Google DeepMind unveils Gemini 4 Argon, its new frontier model",
-      "date": "2026-10-03T06:05:06.210590"
-    },
-    {
       "url_key": "facebook.com/groups/2125261617601525/posts/28098431366524528",
       "title_key": "kestrel s ship details: liberia flagged, 2010 build, 177m long",
       "url": "https://www.facebook.com/groups/2125261617601525/posts/28098431366524528",
@@ -1259,13 +1238,30 @@
       "url": "https://www.facebook.com/clevercreatorai/posts/-a-ship-held-at-port-nineteen-days-before-peak-what-runs-out-first-drop-the-file/122245052492278580",
       "title": "🚢 A ship held at port nineteen days before peak. What runs out first? ⚡ Drop the files into ChatterMate.Ai: Auto picks the model, it finds the 37 SKUs at risk, searches routes with sources, and drafts",
       "date": "2026-12-01T07:07:30.873703"
+    },
+    {
+      "url_key": "isemar.org/wp-content/uploads/2026/11/note-de-synthese-286-l-ia-entre-opportunites-et-menaces.pdf",
+      "title_key": "l'intelligence artificielle entre opportunités et menaces",
+      "url": "https://www.isemar.org/wp-content/uploads/2026/11/Note-de-Synthese-286-L-IA-entre-opportunites-et-menaces.pdf",
+      "title": "L'intelligence artificielle entre opportunités et menaces",
+      "date": "2026-12-02T07:07:08.640133"
+    },
+    {
+      "url_key": "starsriches.com/fortune-de-rodolphe-saade",
+      "title_key": "fortune de rodolphe saadé : 31,5 milliards en famille",
+      "url": "https://starsriches.com/fortune-de-rodolphe-saade",
+      "title": "Fortune De Rodolphe Saadé : 31,5 Milliards En Famille",
+      "date": "2026-12-02T07:07:08.640133"
+    },
+    {
+      "url_key": "recordowl.com/company/mistral-ai-pte-ltd",
+      "title_key": "mistral ai pte. ltd. (202452054n)",
+      "url": "https://recordowl.com/company/mistral-ai-pte-ltd",
+      "title": "MISTRAL AI PTE. LTD. (202452054N)",
+      "date": "2026-12-02T07:07:08.640133"
     }
   ],
   "words": [
-    {
-      "word": "cold boot attack",
-      "date": "2026-10-18T06:06:44.903160"
-    },
     {
       "word": "embedding",
       "date": "2026-10-19T06:02:48.834764"
@@ -1441,14 +1437,13 @@
     {
       "word": "memoization",
       "date": "2026-12-01T07:07:30.873703"
+    },
+    {
+      "word": "quantum annealing",
+      "date": "2026-12-02T07:07:08.640133"
     }
   ],
   "quotes": [
-    {
-      "text": "Done is better than perfect.",
-      "author": "Sheryl Sandberg",
-      "date": "2026-10-18T06:06:44.903160"
-    },
     {
       "text": "The best way to predict the future is to invent it.",
       "author": "Alan Kay",
@@ -1668,7 +1663,12 @@
       "text": "The Web is more a social creation than a technical one.",
       "author": "Tim Berners-Lee",
       "date": "2026-12-01T07:07:30.873703"
+    },
+    {
+      "text": "Your most unhappy customers are your greatest source of learning.",
+      "author": "Bill Gates",
+      "date": "2026-12-02T07:07:08.640133"
     }
   ],
-  "last_sent_date": "2026-12-01"
+  "last_sent_date": "2026-12-02"
 }
