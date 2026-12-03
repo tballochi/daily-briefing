@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "facebook.com/groups/2125261617601525/posts/28098431366524528",
-      "title_key": "kestrel s ship details: liberia flagged, 2010 build, 177m long",
-      "url": "https://www.facebook.com/groups/2125261617601525/posts/28098431366524528",
-      "title": "Kestrel S ship details: Liberia flagged, 2010 build, 177m long",
-      "date": "2026-10-04T06:10:51.425683"
-    },
-    {
-      "url_key": "lemonde.fr/en/economy",
-      "title_key": "economy - world news, culture and opinion",
-      "url": "https://www.lemonde.fr/en/economy",
-      "title": "Economy - World news, culture and opinion",
-      "date": "2026-10-04T06:10:51.425683"
-    },
-    {
-      "url_key": "teamvismaleaseabike.com/race-report/news/jakobsen-makes-his-worldtour-team-debut-for-team-visma-lease-a-bike-at-munsterland-giro",
-      "title_key": "jakobsen makes his worldtour team debut…",
-      "url": "https://www.teamvismaleaseabike.com/race-report/news/jakobsen-makes-his-worldtour-team-debut-for-team-visma-lease-a-bike-at-munsterland-giro",
-      "title": "Jakobsen makes his WorldTour team debut…",
-      "date": "2026-10-04T06:10:51.425683"
-    },
-    {
       "url_key": "premai.io/blog/hippa-compliant-ai-tools",
       "title_key": "5 best hipaa-compliant ai platforms & tools for healthcare in 2026",
       "url": "https://www.premai.io/blog/hippa-compliant-ai-tools",
@@ -1259,13 +1238,30 @@
       "url": "https://recordowl.com/company/mistral-ai-pte-ltd",
       "title": "MISTRAL AI PTE. LTD. (202452054N)",
       "date": "2026-12-02T07:07:08.640133"
+    },
+    {
+      "url_key": "x.com/gfbombassei/status/2126372257215729991",
+      "title_key": "giorgio bombassei",
+      "url": "https://x.com/GFBombassei/status/2126372257215729991",
+      "title": "Giorgio Bombassei",
+      "date": "2026-12-03T07:06:56.382248"
+    },
+    {
+      "url_key": "fr.linkedin.com/pulse/startup-news-56-les-24-propositions-de-france-pour-un-buranturu-ah1me",
+      "title_key": "📰 startup news #56 : les 24 propositions de france digitale pour ...",
+      "url": "https://fr.linkedin.com/pulse/startup-news-56-les-24-propositions-de-france-pour-un-buranturu-ah1me",
+      "title": "📰 Startup News #56 : Les 24 propositions de France Digitale pour ...",
+      "date": "2026-12-03T07:06:56.382248"
+    },
+    {
+      "url_key": "cyclinguptodate.com/cycling/im-in-talks-with-several-teams-paul-seixas-reveals-contract-discussions-as-he-keeps-his-options-open-for-long-term-future",
+      "title_key": "“i’m in talks with several teams\" - paul seixas reveals contract discussions as he keeps his options open for long-term future",
+      "url": "https://cyclinguptodate.com/cycling/im-in-talks-with-several-teams-paul-seixas-reveals-contract-discussions-as-he-keeps-his-options-open-for-long-term-future",
+      "title": "“I’m in talks with several teams\" - Paul Seixas reveals contract discussions as he keeps his options open for long-term future",
+      "date": "2026-12-03T07:06:56.382248"
     }
   ],
   "words": [
-    {
-      "word": "embedding",
-      "date": "2026-10-19T06:02:48.834764"
-    },
     {
       "word": "zero‑knowledge proof",
       "date": "2026-10-20T06:04:11.675280"
@@ -1441,14 +1437,13 @@
     {
       "word": "quantum annealing",
       "date": "2026-12-02T07:07:08.640133"
+    },
+    {
+      "word": "protobuf",
+      "date": "2026-12-03T07:06:56.382248"
     }
   ],
   "quotes": [
-    {
-      "text": "The best way to predict the future is to invent it.",
-      "author": "Alan Kay",
-      "date": "2026-10-19T06:02:48.834764"
-    },
     {
       "text": "The only way to do great work is to love what you do.",
       "author": "Steve Jobs",
@@ -1668,7 +1663,12 @@
       "text": "Your most unhappy customers are your greatest source of learning.",
       "author": "Bill Gates",
       "date": "2026-12-02T07:07:08.640133"
+    },
+    {
+      "text": "The best way to predict the future is to invent it.",
+      "author": "Alan Kay",
+      "date": "2026-12-03T07:06:56.382248"
     }
   ],
-  "last_sent_date": "2026-12-02"
+  "last_sent_date": "2026-12-03"
 }
