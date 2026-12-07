@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "mistral.ai/cloud/compute",
-      "title_key": "ai cloud for training and inference at scale | mistral",
-      "url": "https://mistral.ai/cloud/compute",
-      "title": "AI Cloud for training and inference at scale | Mistral",
-      "date": "2026-10-08T06:06:23.664079"
-    },
-    {
-      "url_key": "offshore-energy.biz/topic/it-software",
-      "title_key": "it & software - offshore energy",
-      "url": "https://www.offshore-energy.biz/topic/it-software?region=europe-eurasia&page=3",
-      "title": "IT & Software - Offshore Energy",
-      "date": "2026-10-08T06:06:23.664079"
-    },
-    {
-      "url_key": "instagram.com/p/dek0vkydb4v",
-      "title_key": "europe advances ai with mistral large 4, a trillion ...",
-      "url": "https://www.instagram.com/p/DeK0vkyDb4V",
-      "title": "Europe advances AI with Mistral Large 4, a trillion ...",
-      "date": "2026-10-08T06:06:23.664079"
-    },
-    {
       "url_key": "logisticsmgmt.com/article/cma_cgm_groups_1.4_billion_acquisition_of_fedex_supply_chain_is_a_done_deal",
       "title_key": "cma cgm group’s $1.4 billion acquisition of fedex supply chain is a done deal - logistics management",
       "url": "https://www.logisticsmgmt.com/article/cma_cgm_groups_1.4_billion_acquisition_of_fedex_supply_chain_is_a_done_deal",
@@ -1259,13 +1238,30 @@
       "url": "https://www.prnewswire.com/news-releases/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents-302953924.html",
       "title": "Zapier opens public beta of Zaps built and maintained by AI agents",
       "date": "2026-12-06T07:04:26.184655"
+    },
+    {
+      "url_key": "france24.com/en/live-news/20261202-eight-firms-back-joint-projects-to-help-europe-compete-in-ai-race",
+      "title_key": "eight firms back joint projects to help europe compete in ai race",
+      "url": "https://www.france24.com/en/live-news/20261202-eight-firms-back-joint-projects-to-help-europe-compete-in-ai-race",
+      "title": "Eight firms back joint projects to help Europe compete in AI race",
+      "date": "2026-12-07T07:07:00.577687"
+    },
+    {
+      "url_key": "seagatelogistics.org/news/agentic-ai-freight-forwarding-2027",
+      "title_key": "agentic ai in freight forwarding: evidence vs hype in 2027 - seagatelogistics.org",
+      "url": "https://seagatelogistics.org/news/agentic-ai-freight-forwarding-2027",
+      "title": "Agentic AI in Freight Forwarding: Evidence vs Hype in 2027 - seagatelogistics.org",
+      "date": "2026-12-07T07:07:00.577687"
+    },
+    {
+      "url_key": "morningstar.com/news/business-wire/20261203322275/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform",
+      "title_key": "freightmate puts freight forwarding on autopilot with new ai-native platform | morningstar",
+      "url": "https://www.morningstar.com/news/business-wire/20261203322275/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform",
+      "title": "Freightmate Puts Freight Forwarding on Autopilot with New AI-Native Platform | Morningstar",
+      "date": "2026-12-07T07:07:00.577687"
     }
   ],
   "words": [
-    {
-      "word": "microkernel",
-      "date": "2026-10-23T06:06:16.176312"
-    },
     {
       "word": "circuit breaker",
       "date": "2026-10-24T06:05:00.322426"
@@ -1441,14 +1437,13 @@
     {
       "word": "fine-tuning",
       "date": "2026-12-06T07:04:26.184655"
+    },
+    {
+      "word": "embedding",
+      "date": "2026-12-07T07:07:00.577687"
     }
   ],
   "quotes": [
-    {
-      "text": "The Web was designed to be a universal medium for sharing information, not a platform for profit.",
-      "author": "Tim Berners-Lee",
-      "date": "2026-10-23T06:06:16.176312"
-    },
     {
       "text": "Talk is cheap. Show me the code.",
       "author": "Linus Torvalds",
@@ -1668,7 +1663,12 @@
       "text": "Design is not just what it looks like and feels like. Design is how it works.",
       "author": "Steve Jobs",
       "date": "2026-12-06T07:04:26.184655"
+    },
+    {
+      "text": "The only way to do great work is to love what you do.",
+      "author": "Steve Jobs",
+      "date": "2026-12-07T07:07:00.577687"
     }
   ],
-  "last_sent_date": "2026-12-06"
+  "last_sent_date": "2026-12-07"
 }
