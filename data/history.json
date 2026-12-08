@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "logisticsmgmt.com/article/cma_cgm_groups_1.4_billion_acquisition_of_fedex_supply_chain_is_a_done_deal",
-      "title_key": "cma cgm group’s $1.4 billion acquisition of fedex supply chain is a done deal - logistics management",
-      "url": "https://www.logisticsmgmt.com/article/cma_cgm_groups_1.4_billion_acquisition_of_fedex_supply_chain_is_a_done_deal",
-      "title": "CMA CGM Group’s $1.4 billion acquisition of FedEx Supply Chain is a done deal - Logistics Management",
-      "date": "2026-10-09T06:04:16.640328"
-    },
-    {
-      "url_key": "reuters.com/business/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-2026-10-07",
-      "title_key": "anthropic launches third claude 5.5 model, expanding ai lineup before planned ipo | reuters",
-      "url": "https://www.reuters.com/business/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-2026-10-07",
-      "title": "Anthropic launches third Claude 5.5 model, expanding AI lineup before planned IPO | Reuters",
-      "date": "2026-10-09T06:04:16.640328"
-    },
-    {
-      "url_key": "reuters.com/business/nvidia-backed-upscale-ai-launches-platform-connect-chips-rival-suppliers-2026-10-08",
-      "title_key": "nvidia-backed upscale ai launches platform to connect chips from rival suppliers",
-      "url": "https://www.reuters.com/business/nvidia-backed-upscale-ai-launches-platform-connect-chips-rival-suppliers-2026-10-08",
-      "title": "Nvidia-backed Upscale AI launches platform to connect chips from rival suppliers",
-      "date": "2026-10-09T06:04:16.640328"
-    },
-    {
       "url_key": "instagram.com/p/den6yrve82-",
       "title_key": "mistralailabs new 1t-parameter multimodal open model ...",
       "url": "https://www.instagram.com/p/DeN6yRvE82-",
@@ -1259,13 +1238,30 @@
       "url": "https://www.morningstar.com/news/business-wire/20261203322275/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform",
       "title": "Freightmate Puts Freight Forwarding on Autopilot with New AI-Native Platform | Morningstar",
       "date": "2026-12-07T07:07:00.577687"
+    },
+    {
+      "url_key": "apis.io/providers/cma-cgm",
+      "title_key": "cma cgm api — docs, endpoints & openapi | apis.io",
+      "url": "https://apis.io/providers/cma-cgm",
+      "title": "CMA CGM API — Docs, Endpoints & OpenAPI | APIs.io",
+      "date": "2026-12-08T07:04:16.492026"
+    },
+    {
+      "url_key": "linkedin.com/posts/ahmed-rachid_grateful-for-the-trust-and-partnership-with-activity-7534667378828218368-fstb",
+      "title_key": "grateful for the trust and partnership with cma cgm. excited about what we've achieved so far and, even more, about what's next! ❄️🚢 | ahmed rachid hazourli",
+      "url": "https://www.linkedin.com/posts/ahmed-rachid_grateful-for-the-trust-and-partnership-with-activity-7534667378828218368-fstb",
+      "title": "Grateful for the trust and partnership with CMA CGM. Excited about what we've achieved so far and, even more, about what's next! ❄️🚢 | Ahmed Rachid Hazourli",
+      "date": "2026-12-08T07:04:16.492026"
+    },
+    {
+      "url_key": "constructionworld.in/policy-updates-and-economic-news/cma-cgm-restores-karachi-on-europe-india-shipping-route/101590",
+      "title_key": "cma cgm restores karachi on europe-india shipping route",
+      "url": "https://www.constructionworld.in/policy-updates-and-economic-news/cma-cgm-restores-karachi-on-europe-india-shipping-route/101590",
+      "title": "CMA CGM Restores Karachi on Europe-India Shipping Route",
+      "date": "2026-12-08T07:04:16.492026"
     }
   ],
   "words": [
-    {
-      "word": "circuit breaker",
-      "date": "2026-10-24T06:05:00.322426"
-    },
     {
       "word": "latency",
       "date": "2026-10-25T07:05:34.968287"
@@ -1441,14 +1437,13 @@
     {
       "word": "embedding",
       "date": "2026-12-07T07:07:00.577687"
+    },
+    {
+      "word": "circuit breaker",
+      "date": "2026-12-08T07:04:16.492026"
     }
   ],
   "quotes": [
-    {
-      "text": "Talk is cheap. Show me the code.",
-      "author": "Linus Torvalds",
-      "date": "2026-10-24T06:05:00.322426"
-    },
     {
       "text": "The greatest danger of artificial intelligence is that people will stop thinking.",
       "author": "Stephen Hawking",
@@ -1668,7 +1663,12 @@
       "text": "The only way to do great work is to love what you do.",
       "author": "Steve Jobs",
       "date": "2026-12-07T07:07:00.577687"
+    },
+    {
+      "text": "Software is eating the world.",
+      "author": "Marc Andreessen",
+      "date": "2026-12-08T07:04:16.492026"
     }
   ],
-  "last_sent_date": "2026-12-07"
+  "last_sent_date": "2026-12-08"
 }
