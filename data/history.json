@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "instagram.com/p/den6yrve82-",
-      "title_key": "mistralailabs new 1t-parameter multimodal open model ...",
-      "url": "https://www.instagram.com/p/DeN6yRvE82-",
-      "title": "mistralailabs new 1T-parameter multimodal open model ...",
-      "date": "2026-10-10T06:06:01.704668"
-    },
-    {
-      "url_key": "futuribles.com/ia-quelle-strategie-pour-mistral",
-      "title_key": "ia : quelle stratégie pour mistral ?",
-      "url": "https://www.futuribles.com/ia-quelle-strategie-pour-mistral",
-      "title": "IA : quelle stratégie pour Mistral ?",
-      "date": "2026-10-10T06:06:01.704668"
-    },
-    {
-      "url_key": "stateof.ai/state-of-ai-report-2026.pdf",
-      "title_key": "state of ai report 2026 - final",
-      "url": "https://www.stateof.ai/State-of-AI-Report-2026.pdf",
-      "title": "State of AI Report 2026 - FINAL",
-      "date": "2026-10-10T06:06:01.704668"
-    },
-    {
       "url_key": "marinevesseltraffic.com/container-lines-maps/cma%20cgm",
       "title_key": "cma cgm line container ships live fleet map with current ...",
       "url": "https://www.marinevesseltraffic.com/container-lines-maps/CMA%20CGM",
@@ -1259,6 +1238,27 @@
       "url": "https://www.constructionworld.in/policy-updates-and-economic-news/cma-cgm-restores-karachi-on-europe-india-shipping-route/101590",
       "title": "CMA CGM Restores Karachi on Europe-India Shipping Route",
       "date": "2026-12-08T07:04:16.492026"
+    },
+    {
+      "url_key": "bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
+      "title_key": "new 24,000teu cma cgm boxship begins maiden voyage from china",
+      "url": "https://www.bairdmaritime.com/shipping/boxships/cma-cgm-luxembourg-maiden-voyage",
+      "title": "New 24,000TEU CMA CGM boxship begins maiden voyage from China",
+      "date": "2026-12-09T07:03:54.404040"
+    },
+    {
+      "url_key": "emergent.sh/news/mistral-crash-dynamics-crashtral-physics",
+      "title_key": "mistral crash dynamics (crashtral) physics model debuts",
+      "url": "https://emergent.sh/news/mistral-crash-dynamics-crashtral-physics",
+      "title": "Mistral Crash Dynamics (Crashtral) Physics Model Debuts",
+      "date": "2026-12-09T07:03:54.404040"
+    },
+    {
+      "url_key": "mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost",
+      "title_key": "github launches copilot fusion, claiming top coding-agent benchmark scores",
+      "url": "https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost",
+      "title": "GitHub launches Copilot Fusion, claiming top coding-agent benchmark scores",
+      "date": "2026-12-09T07:03:54.404040"
     }
   ],
   "words": [
@@ -1441,6 +1441,10 @@
     {
       "word": "circuit breaker",
       "date": "2026-12-08T07:04:16.492026"
+    },
+    {
+      "word": "rollback",
+      "date": "2026-12-09T07:03:54.404040"
     }
   ],
   "quotes": [
@@ -1668,7 +1672,12 @@
       "text": "Software is eating the world.",
       "author": "Marc Andreessen",
       "date": "2026-12-08T07:04:16.492026"
+    },
+    {
+      "text": "The Internet is the first thing that humanity has built that humanity doesn't understand, the largest experiment in anarchy we have ever had.",
+      "author": "Eric Schmidt",
+      "date": "2026-12-09T07:03:54.404040"
     }
   ],
-  "last_sent_date": "2026-12-08"
+  "last_sent_date": "2026-12-09"
 }
