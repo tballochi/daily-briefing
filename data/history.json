@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "marinevesseltraffic.com/container-lines-maps/cma%20cgm",
-      "title_key": "cma cgm line container ships live fleet map with current ...",
-      "url": "https://www.marinevesseltraffic.com/container-lines-maps/CMA%20CGM",
-      "title": "CMA CGM line container ships live fleet map with current ...",
-      "date": "2026-10-11T06:06:22.055312"
-    },
-    {
-      "url_key": "fr.linkedin.com/jobs/view/senior-m-a-lawyer-at-axa-4476774096",
-      "title_key": "senior m&a lawyer chez axa — paris",
-      "url": "https://fr.linkedin.com/jobs/view/senior-m-a-lawyer-at-axa-4476774096",
-      "title": "Senior M&A Lawyer chez AXA — Paris",
-      "date": "2026-10-11T06:06:22.055312"
-    },
-    {
-      "url_key": "tradersunion.com/news/geopolitics-trade/show/3740396-cma-reviews-macquarie-eag-gas-deal",
-      "title_key": "cma reviews macquarie remedy offer for eag gas meter ...",
-      "url": "https://tradersunion.com/news/geopolitics-trade/show/3740396-cma-reviews-macquarie-eag-gas-deal",
-      "title": "CMA reviews Macquarie remedy offer for EAG gas meter ...",
-      "date": "2026-10-11T06:06:22.055312"
-    },
-    {
       "url_key": "layer3labs.io/guides/mistral-ai-explained",
       "title_key": "mistral ai is the paris lab behind vibe and mistral large 4",
       "url": "https://www.layer3labs.io/guides/mistral-ai-explained",
@@ -1259,13 +1238,30 @@
       "url": "https://mlq.ai/news/github-launches-copilot-fusion-topping-coding-agent-benchmarks-at-a-third-of-claude-codes-cost",
       "title": "GitHub launches Copilot Fusion, claiming top coding-agent benchmark scores",
       "date": "2026-12-09T07:03:54.404040"
+    },
+    {
+      "url_key": "mean.ceo/startup-blog/tpost/european-alternatives-to-us-tech",
+      "title_key": "european alternatives to us tech (2027) | the bootstrapper's saas stack with monthly bills | mean ceo",
+      "url": "https://mean.ceo/startup-blog/tpost/european-alternatives-to-us-tech",
+      "title": "European Alternatives to US Tech (2027) | The Bootstrapper's SaaS Stack With Monthly Bills | Mean CEO",
+      "date": "2026-12-10T07:04:33.541316"
+    },
+    {
+      "url_key": "imarinenews.com/41498.html",
+      "title_key": "cma cgm acquires two 7,000-ceu pctcs from eps - imarine",
+      "url": "https://www.imarinenews.com/41498.html",
+      "title": "CMA CGM Acquires Two 7,000-CEU PCTCs from EPS - iMarine",
+      "date": "2026-12-10T07:04:33.541316"
+    },
+    {
+      "url_key": "container-mag.com/article/capital-maritime-finance-buys-three-newbuilds-for-us-277m-on-4ojbgi6y",
+      "title_key": "capital maritime finance buys three newbuilds for us$277m on ten-year cma cgm charters | container management",
+      "url": "https://container-mag.com/article/capital-maritime-finance-buys-three-newbuilds-for-us-277m-on-4ojbgi6y",
+      "title": "Capital Maritime Finance buys three newbuilds for US$277m on ten-year CMA CGM charters | Container Management",
+      "date": "2026-12-10T07:04:33.541316"
     }
   ],
   "words": [
-    {
-      "word": "latency",
-      "date": "2026-10-25T07:05:34.968287"
-    },
     {
       "word": "edge inference",
       "date": "2026-10-26T07:06:45.727529"
@@ -1445,14 +1441,13 @@
     {
       "word": "rollback",
       "date": "2026-12-09T07:03:54.404040"
+    },
+    {
+      "word": "latency",
+      "date": "2026-12-10T07:04:33.541316"
     }
   ],
   "quotes": [
-    {
-      "text": "The greatest danger of artificial intelligence is that people will stop thinking.",
-      "author": "Stephen Hawking",
-      "date": "2026-10-25T07:05:34.968287"
-    },
     {
       "text": "The computer is a tool for the mind.",
       "author": "John McCarthy",
@@ -1677,7 +1672,12 @@
       "text": "The Internet is the first thing that humanity has built that humanity doesn't understand, the largest experiment in anarchy we have ever had.",
       "author": "Eric Schmidt",
       "date": "2026-12-09T07:03:54.404040"
+    },
+    {
+      "text": "Technology is nothing. What's important is that you have a faith in people.",
+      "author": "Steve Jobs",
+      "date": "2026-12-10T07:04:33.541316"
     }
   ],
-  "last_sent_date": "2026-12-09"
+  "last_sent_date": "2026-12-10"
 }
