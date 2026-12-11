@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "layer3labs.io/guides/mistral-ai-explained",
-      "title_key": "mistral ai is the paris lab behind vibe and mistral large 4",
-      "url": "https://www.layer3labs.io/guides/mistral-ai-explained",
-      "title": "Mistral AI Is the Paris Lab Behind Vibe and Mistral Large 4",
-      "date": "2026-10-12T06:06:31.667733"
-    },
-    {
-      "url_key": "idlprocycling.com/cycling/decathlon-cma-cgm-is-building-its-lombardy-team-around-seixas-despite-strange-preparation-we-have-high-hopes-for-this-major-classic",
-      "title_key": "lombardy is major target for seixas, despite unusual preparation",
-      "url": "https://www.idlprocycling.com/cycling/decathlon-cma-cgm-is-building-its-lombardy-team-around-seixas-despite-strange-preparation-we-have-high-hopes-for-this-major-classic",
-      "title": "Lombardy is major target for Seixas, despite unusual preparation",
-      "date": "2026-10-12T06:06:31.667733"
-    },
-    {
-      "url_key": "facebook.com/splash247/posts/ai-risks-hollowing-out-shippings-next-generation-of-expertise/1601158705389701",
-      "title_key": "ai risks hollowing out shipping's next generation of expertise",
-      "url": "https://www.facebook.com/Splash247/posts/ai-risks-hollowing-out-shippings-next-generation-of-expertise/1601158705389701",
-      "title": "AI risks hollowing out shipping's next generation of expertise",
-      "date": "2026-10-12T06:06:31.667733"
-    },
-    {
       "url_key": "freightnews.co.za/article/cma-cgm-partners-with-startup-to-transform-maritime-operations",
       "title_key": "cma cgm partners with startup to transform maritime ...",
       "url": "https://www.freightnews.co.za/article/cma-cgm-partners-with-startup-to-transform-maritime-operations",
@@ -1259,13 +1238,30 @@
       "url": "https://container-mag.com/article/capital-maritime-finance-buys-three-newbuilds-for-us-277m-on-4ojbgi6y",
       "title": "Capital Maritime Finance buys three newbuilds for US$277m on ten-year CMA CGM charters | Container Management",
       "date": "2026-12-10T07:04:33.541316"
+    },
+    {
+      "url_key": "ssfglobal.in/industry_action/shipping-firm-cma-cgm-opens-hyderabad-it-gcc-office-to-integrate-supply-chain-technology-teams",
+      "title_key": "shipping firm, cma cgm opens hyderabad it gcc office to integrate ...",
+      "url": "https://ssfglobal.in/industry_action/shipping-firm-cma-cgm-opens-hyderabad-it-gcc-office-to-integrate-supply-chain-technology-teams",
+      "title": "Shipping Firm, CMA CGM Opens Hyderabad IT GCC Office to Integrate ...",
+      "date": "2026-12-11T07:04:57.020042"
+    },
+    {
+      "url_key": "emergent.sh/news/openai-gpt-5-o3-retire-dec-11-what-developers",
+      "title_key": "openai gpt-5 and o3 retire dec 11: what developers must do",
+      "url": "https://emergent.sh/news/openai-gpt-5-o3-retire-dec-11-what-developers",
+      "title": "OpenAI GPT-5 and O3 Retire Dec 11: What Developers Must Do",
+      "date": "2026-12-11T07:04:57.020042"
+    },
+    {
+      "url_key": "emergent.sh/news/mistral-vibe-coding-agent-targets-large",
+      "title_key": "mistral vibe coding agent targets large codebases",
+      "url": "https://emergent.sh/news/mistral-vibe-coding-agent-targets-large",
+      "title": "Mistral Vibe Coding Agent Targets Large Codebases",
+      "date": "2026-12-11T07:04:57.020042"
     }
   ],
   "words": [
-    {
-      "word": "edge inference",
-      "date": "2026-10-26T07:06:45.727529"
-    },
     {
       "word": "vector database",
       "date": "2026-10-27T07:04:58.319135"
@@ -1445,14 +1441,13 @@
     {
       "word": "latency",
       "date": "2026-12-10T07:04:33.541316"
+    },
+    {
+      "word": "microservice",
+      "date": "2026-12-11T07:04:57.020042"
     }
   ],
   "quotes": [
-    {
-      "text": "The computer is a tool for the mind.",
-      "author": "John McCarthy",
-      "date": "2026-10-26T07:06:45.727529"
-    },
     {
       "text": "The only constant in technology is change.",
       "author": "John Chambers",
@@ -1677,7 +1672,12 @@
       "text": "Technology is nothing. What's important is that you have a faith in people.",
       "author": "Steve Jobs",
       "date": "2026-12-10T07:04:33.541316"
+    },
+    {
+      "text": "The Web was designed to be a global, open platform for collaboration.",
+      "author": "Tim Berners‑Lee",
+      "date": "2026-12-11T07:04:57.020042"
     }
   ],
-  "last_sent_date": "2026-12-10"
+  "last_sent_date": "2026-12-11"
 }
