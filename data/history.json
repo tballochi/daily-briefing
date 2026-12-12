@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "freightnews.co.za/article/cma-cgm-partners-with-startup-to-transform-maritime-operations",
-      "title_key": "cma cgm partners with startup to transform maritime ...",
-      "url": "https://www.freightnews.co.za/article/cma-cgm-partners-with-startup-to-transform-maritime-operations",
-      "title": "CMA CGM partners with startup to transform maritime ...",
-      "date": "2026-10-13T06:06:01.889379"
-    },
-    {
-      "url_key": "fr.linkedin.com/jobs/view/machine-learning-research-intern-4%e2%80%936-months-at-skypher-4475415798",
-      "title_key": "machine learning research intern (4–6 months)",
-      "url": "https://fr.linkedin.com/jobs/view/machine-learning-research-intern-4%E2%80%936-months-at-skypher-4475415798",
-      "title": "Machine Learning Research Intern (4–6 months)",
-      "date": "2026-10-13T06:06:01.889379"
-    },
-    {
-      "url_key": "tao.media/openai-rolls-out-gpt-6-with-intelligent-ui-to-chatgpt-users",
-      "title_key": "openai rolls out gpt-6 with intelligent ui to chatgpt users",
-      "url": "https://www.tao.media/openai-rolls-out-gpt-6-with-intelligent-ui-to-chatgpt-users",
-      "title": "OpenAI Rolls Out GPT-6 With Intelligent UI to ChatGPT Users",
-      "date": "2026-10-13T06:06:01.889379"
-    },
-    {
       "url_key": "seanews.com.tr/article/cma-cgm-finalizes-14-billion-acquisition-of-fedex-supply-chain-to-enhance-logistics-network-mv00tkvr",
       "title_key": "cma cgm finalizes $1.4 billion acquisition of fedex supply chain to enhance logistics network | seanews",
       "url": "https://www.seanews.com.tr/article/cma-cgm-finalizes-14-billion-acquisition-of-fedex-supply-chain-to-enhance-logistics-network-mv00tkvr",
@@ -1259,13 +1238,30 @@
       "url": "https://emergent.sh/news/mistral-vibe-coding-agent-targets-large",
       "title": "Mistral Vibe Coding Agent Targets Large Codebases",
       "date": "2026-12-11T07:04:57.020042"
+    },
+    {
+      "url_key": "puentedemando.com/en/cma-cgm-new-container-ships",
+      "title_key": "cma cgm accelerates fleet expansion with order of twelve new 24,000 teu container ships » puente de mando",
+      "url": "https://www.puentedemando.com/en/cma-cgm-new-container-ships",
+      "title": "CMA CGM Accelerates Fleet Expansion with Order of Twelve New 24,000 TEU Container Ships » Puente de Mando",
+      "date": "2026-12-12T07:02:52.092274"
+    },
+    {
+      "url_key": "instagram.com/p/dgu6ojtnr0m",
+      "title_key": "cma cgm lebanon on instagram: \"reliable land freight, every step of the way. 🚛 cma cgm provides dependable inland transportation so…\"",
+      "url": "https://www.instagram.com/p/Dgu6OjtNR0m",
+      "title": "CMA CGM Lebanon on Instagram: \"Reliable land freight, every step of the way. 🚛 CMA CGM provides dependable inland transportation so…\"",
+      "date": "2026-12-12T07:02:52.092274"
+    },
+    {
+      "url_key": "rpabotsworld.com/zapier-next-gen-zaps-ai-agent-automation-small-business-guide-2026",
+      "title_key": "zapier next gen zaps: ai agent automation guide (2026) - rpabots.world",
+      "url": "https://rpabotsworld.com/zapier-next-gen-zaps-ai-agent-automation-small-business-guide-2026",
+      "title": "Zapier Next Gen Zaps: AI Agent Automation Guide (2026) - RPABOTS.WORLD",
+      "date": "2026-12-12T07:02:52.092274"
     }
   ],
   "words": [
-    {
-      "word": "vector database",
-      "date": "2026-10-27T07:04:58.319135"
-    },
     {
       "word": "vector search",
       "date": "2026-10-28T07:05:59.791663"
@@ -1445,14 +1441,13 @@
     {
       "word": "microservice",
       "date": "2026-12-11T07:04:57.020042"
+    },
+    {
+      "word": "namespace",
+      "date": "2026-12-12T07:02:52.092274"
     }
   ],
   "quotes": [
-    {
-      "text": "The only constant in technology is change.",
-      "author": "John Chambers",
-      "date": "2026-10-27T07:04:58.319135"
-    },
     {
       "text": "When something is important enough, you do it even if the odds are against you.",
       "author": "Elon Musk",
@@ -1677,7 +1672,12 @@
       "text": "The Web was designed to be a global, open platform for collaboration.",
       "author": "Tim Berners‑Lee",
       "date": "2026-12-11T07:04:57.020042"
+    },
+    {
+      "text": "Talk is cheap. Show me the code.",
+      "author": "Linus Torvalds",
+      "date": "2026-12-12T07:02:52.092274"
     }
   ],
-  "last_sent_date": "2026-12-11"
+  "last_sent_date": "2026-12-12"
 }
