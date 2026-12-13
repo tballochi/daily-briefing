@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "seanews.com.tr/article/cma-cgm-finalizes-14-billion-acquisition-of-fedex-supply-chain-to-enhance-logistics-network-mv00tkvr",
-      "title_key": "cma cgm finalizes $1.4 billion acquisition of fedex supply chain to enhance logistics network | seanews",
-      "url": "https://www.seanews.com.tr/article/cma-cgm-finalizes-14-billion-acquisition-of-fedex-supply-chain-to-enhance-logistics-network-mv00tkvr",
-      "title": "CMA CGM Finalizes $1.4 Billion Acquisition of FedEx Supply Chain to Enhance Logistics Network | SeaNews",
-      "date": "2026-10-14T06:04:15.602856"
-    },
-    {
-      "url_key": "unite.ai/anthropic-releases-claude-haiku-5-5-cutting-small-model-api-prices",
-      "title_key": "anthropic releases claude haiku 5.5, cutting small-model api prices – unite.ai",
-      "url": "https://www.unite.ai/anthropic-releases-claude-haiku-5-5-cutting-small-model-api-prices",
-      "title": "Anthropic Releases Claude Haiku 5.5, Cutting Small-Model API Prices – Unite.AI",
-      "date": "2026-10-14T06:04:15.602856"
-    },
-    {
-      "url_key": "ca.finance.yahoo.com/news/dxc-langchain-advance-agentic-ai-040100595.html",
-      "title_key": "dxc and langchain advance agentic ai harnesses for mission-critical it operations",
-      "url": "https://ca.finance.yahoo.com/news/dxc-langchain-advance-agentic-ai-040100595.html",
-      "title": "DXC and LangChain Advance Agentic AI Harnesses for Mission-Critical IT Operations",
-      "date": "2026-10-14T06:04:15.602856"
-    },
-    {
       "url_key": "dataportuaria.com/en/internacional/environment-and-energy/singapore-cma-cgm-and-slng-partner-to-develop-liquefied-bio-methane-fuel-034212",
       "title_key": "singapore, cma cgm and slng partner to develop liquefied bio-methane fuel — dataportuaria",
       "url": "https://dataportuaria.com/en/internacional/environment-and-energy/singapore-cma-cgm-and-slng-partner-to-develop-liquefied-bio-methane-fuel-034212",
@@ -1259,17 +1238,30 @@
       "url": "https://rpabotsworld.com/zapier-next-gen-zaps-ai-agent-automation-small-business-guide-2026",
       "title": "Zapier Next Gen Zaps: AI Agent Automation Guide (2026) - RPABOTS.WORLD",
       "date": "2026-12-12T07:02:52.092274"
+    },
+    {
+      "url_key": "ontransegy.com/cma-cgm-adds-new-vessel-to-asia-europe-service-fourth-of-ten-ordered-in-mid-2023",
+      "title_key": "cma cgm adds new vessel to asia-europe service, fourth of…",
+      "url": "https://ontransegy.com/cma-cgm-adds-new-vessel-to-asia-europe-service-fourth-of-ten-ordered-in-mid-2023",
+      "title": "CMA CGM Adds New Vessel to Asia-Europe Service, Fourth of…",
+      "date": "2026-12-13T07:05:50.394572"
+    },
+    {
+      "url_key": "mlq.ai/news/openai-shuts-off-gpt-5-and-o3-in-its-api-on-dec-11-what-replaces-them",
+      "title_key": "openai shuts off gpt-5 and o3 in its api on dec. 11: what replaces them | mlq.ai",
+      "url": "https://mlq.ai/news/openai-shuts-off-gpt-5-and-o3-in-its-api-on-dec-11-what-replaces-them",
+      "title": "OpenAI shuts off GPT-5 and o3 in its API on Dec. 11: what replaces them | MLQ.ai",
+      "date": "2026-12-13T07:05:50.394572"
+    },
+    {
+      "url_key": "unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost",
+      "title_key": "github’s copilot fusion max leads coding agent index at lower cost – unite.ai",
+      "url": "https://www.unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost",
+      "title": "GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost – Unite.AI",
+      "date": "2026-12-13T07:05:50.394572"
     }
   ],
   "words": [
-    {
-      "word": "vector search",
-      "date": "2026-10-28T07:05:59.791663"
-    },
-    {
-      "word": "quantization",
-      "date": "2026-10-29T07:04:05.213060"
-    },
     {
       "word": "branch prediction",
       "date": "2026-10-30T07:02:35.745778"
@@ -1445,19 +1437,13 @@
     {
       "word": "namespace",
       "date": "2026-12-12T07:02:52.092274"
+    },
+    {
+      "word": "quantization",
+      "date": "2026-12-13T07:05:50.394572"
     }
   ],
   "quotes": [
-    {
-      "text": "When something is important enough, you do it even if the odds are against you.",
-      "author": "Elon Musk",
-      "date": "2026-10-28T07:05:59.791663"
-    },
-    {
-      "text": "Technology is best when it brings people together.",
-      "author": "Matt Mullenweg",
-      "date": "2026-10-29T07:04:05.213060"
-    },
     {
       "text": "Innovation is saying no to 1,000 things.",
       "author": "Steve Jobs",
@@ -1677,7 +1663,12 @@
       "text": "Talk is cheap. Show me the code.",
       "author": "Linus Torvalds",
       "date": "2026-12-12T07:02:52.092274"
+    },
+    {
+      "text": "When something is important enough, you do it even if the odds are not in your favor.",
+      "author": "Elon Musk",
+      "date": "2026-12-13T07:05:50.394572"
     }
   ],
-  "last_sent_date": "2026-12-12"
+  "last_sent_date": "2026-12-13"
 }
