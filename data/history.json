@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "dataportuaria.com/en/internacional/environment-and-energy/singapore-cma-cgm-and-slng-partner-to-develop-liquefied-bio-methane-fuel-034212",
-      "title_key": "singapore, cma cgm and slng partner to develop liquefied bio-methane fuel — dataportuaria",
-      "url": "https://dataportuaria.com/en/internacional/environment-and-energy/singapore-cma-cgm-and-slng-partner-to-develop-liquefied-bio-methane-fuel-034212",
-      "title": "Singapore, CMA CGM and SLNG partner to develop liquefied bio-methane fuel — DataPortuaria",
-      "date": "2026-10-15T06:02:51.709663"
-    },
-    {
-      "url_key": "deccanchronicle.com/technology/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-1994077",
-      "title_key": "anthropic launches third claude 5.5 model, expanding ai lineup before planned ipo",
-      "url": "https://www.deccanchronicle.com/technology/anthropic-launches-third-claude-55-model-expanding-ai-lineup-before-planned-ipo-1994077",
-      "title": "Anthropic Launches Third Claude 5.5 Model, Expanding AI Lineup Before Planned IPO",
-      "date": "2026-10-15T06:02:51.709663"
-    },
-    {
-      "url_key": "tech-insider.org/anthropic-ipo-revenue-16-8-billion-2026",
-      "title_key": "anthropic q3 revenue hits $16.8b, 45% jump pre-ipo",
-      "url": "https://tech-insider.org/anthropic-ipo-revenue-16-8-billion-2026",
-      "title": "Anthropic Q3 Revenue Hits $16.8B, 45% Jump Pre-IPO",
-      "date": "2026-10-15T06:02:51.709663"
-    },
-    {
       "url_key": "instagram.com/reel/dera2w7sdv_",
       "title_key": "👉🏻 follow to receive complete setup in dm",
       "url": "https://www.instagram.com/reel/DeRa2w7sdV_",
@@ -1259,13 +1238,30 @@
       "url": "https://www.unite.ai/githubs-copilot-fusion-max-leads-coding-agent-index-at-lower-cost",
       "title": "GitHub’s Copilot Fusion Max Leads Coding Agent Index at Lower Cost – Unite.AI",
       "date": "2026-12-13T07:05:50.394572"
+    },
+    {
+      "url_key": "cma-cgm.com/local/sweden",
+      "title_key": "cma cgm sweden | about us",
+      "url": "https://www.cma-cgm.com/local/sweden",
+      "title": "CMA CGM Sweden | About us",
+      "date": "2026-12-14T07:04:30.309778"
+    },
+    {
+      "url_key": "femaleswitch.org/startup-blog/tpost/alternatives-to-grok",
+      "title_key": "alternatives to grok | 9 picks, women-founded tools first | female entrepreneurs",
+      "url": "https://femaleswitch.org/startup-blog/tpost/alternatives-to-grok",
+      "title": "Alternatives to Grok | 9 Picks, Women-Founded Tools First | Female Entrepreneurs",
+      "date": "2026-12-14T07:04:30.309778"
+    },
+    {
+      "url_key": "facebook.com/whatisthisbrandfb/posts/what-is-cma-cgm-cma-cgm-is-a-container-shipping-and-logistics-group-based-in-mar/122112414369556849",
+      "title_key": "what is this brand on facebook: \"what is cma cgm? 🔎 cma cgm is a container shipping and logistics group based in marseille, france, t…\"",
+      "url": "https://www.facebook.com/whatisthisbrandfb/posts/what-is-cma-cgm-cma-cgm-is-a-container-shipping-and-logistics-group-based-in-mar/122112414369556849",
+      "title": "What Is This Brand on Facebook: \"What is CMA CGM? 🔎 CMA CGM is a container shipping and logistics group based in Marseille, France, t…\"",
+      "date": "2026-12-14T07:04:30.309778"
     }
   ],
   "words": [
-    {
-      "word": "branch prediction",
-      "date": "2026-10-30T07:02:35.745778"
-    },
     {
       "word": "idempotent",
       "date": "2026-10-31T07:05:59.941178"
@@ -1441,14 +1437,13 @@
     {
       "word": "quantization",
       "date": "2026-12-13T07:05:50.394572"
+    },
+    {
+      "word": "distributed ledger",
+      "date": "2026-12-14T07:04:30.309778"
     }
   ],
   "quotes": [
-    {
-      "text": "Innovation is saying no to 1,000 things.",
-      "author": "Steve Jobs",
-      "date": "2026-10-30T07:02:35.745778"
-    },
     {
       "text": "The most dangerous phrase in the language is, “we’ve always done it this way.”",
       "author": "Grace Hopper",
@@ -1668,7 +1663,12 @@
       "text": "When something is important enough, you do it even if the odds are not in your favor.",
       "author": "Elon Musk",
       "date": "2026-12-13T07:05:50.394572"
+    },
+    {
+      "text": "The greatest danger of artificial intelligence is not that it will become malevolent, but that it will become competent.",
+      "author": "Stuart Russell",
+      "date": "2026-12-14T07:04:30.309778"
     }
   ],
-  "last_sent_date": "2026-12-13"
+  "last_sent_date": "2026-12-14"
 }
