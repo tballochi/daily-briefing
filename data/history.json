@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "instagram.com/reel/dera2w7sdv_",
-      "title_key": "👉🏻 follow to receive complete setup in dm",
-      "url": "https://www.instagram.com/reel/DeRa2w7sdV_",
-      "title": "👉🏻 Follow to receive complete setup in DM",
-      "date": "2026-10-16T06:06:58.172140"
-    },
-    {
-      "url_key": "admiralmarkets.com/education/articles/shares/mistral-ai-valuation",
-      "title_key": "mistral ai valuation: €21bn series d and asml's 11% stake",
-      "url": "https://admiralmarkets.com/education/articles/shares/mistral-ai-valuation",
-      "title": "Mistral AI Valuation: €21bn Series D and ASML's 11% Stake",
-      "date": "2026-10-16T06:06:58.172140"
-    },
-    {
-      "url_key": "einpresswire.com/article/949012586/china-merchants-energy-shipping-and-rina-partner-to-explore-ai-driven-ship-operations-and-next-gen-maritime-technologies",
-      "title_key": "china merchants energy shipping and rina partner to explore ai-driven ship operations and next-gen maritime technologies",
-      "url": "https://www.einpresswire.com/article/949012586/china-merchants-energy-shipping-and-rina-partner-to-explore-ai-driven-ship-operations-and-next-gen-maritime-technologies",
-      "title": "China Merchants Energy Shipping and RINA Partner to Explore AI-Driven Ship Operations and Next-Gen Maritime Technologies",
-      "date": "2026-10-16T06:06:58.172140"
-    },
-    {
       "url_key": "admiralmarkets.com/education/articles/shares/eutelsat-stock-analysis-october-2026",
       "title_key": "eutelsat stock analysis: q1 revenues, oneweb and iris²",
       "url": "https://admiralmarkets.com/education/articles/shares/eutelsat-stock-analysis-october-2026",
@@ -1259,6 +1238,27 @@
       "url": "https://www.facebook.com/whatisthisbrandfb/posts/what-is-cma-cgm-cma-cgm-is-a-container-shipping-and-logistics-group-based-in-mar/122112414369556849",
       "title": "What Is This Brand on Facebook: \"What is CMA CGM? 🔎 CMA CGM is a container shipping and logistics group based in Marseille, France, t…\"",
       "date": "2026-12-14T07:04:30.309778"
+    },
+    {
+      "url_key": "instagram.com/p/dgzgc4zdwrm",
+      "title_key": "tangram on instagram: \"𝐊𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐦𝐞𝐞𝐭𝐬 𝐢𝐧𝐧𝐨𝐯𝐚𝐭𝐢𝐨𝐧 𝐚𝐭 𝐓𝐀𝐍𝐆𝐑𝐀𝐌! 🚀 this week, tangram brought together experts from the cma cg…\"",
+      "url": "https://www.instagram.com/p/Dgzgc4ZDWrM",
+      "title": "TANGRAM on Instagram: \"𝐊𝐧𝐨𝐰𝐥𝐞𝐝𝐠𝐞 𝐦𝐞𝐞𝐭𝐬 𝐢𝐧𝐧𝐨𝐯𝐚𝐭𝐢𝐨𝐧 𝐚𝐭 𝐓𝐀𝐍𝐆𝐑𝐀𝐌! 🚀 This week, TANGRAM brought together experts from the CMA CG…\"",
+      "date": "2026-12-15T07:04:08.348229"
+    },
+    {
+      "url_key": "sg.linkedin.com/in/ashenwagachchi",
+      "title_key": "ashen wagachchi - mistral ai",
+      "url": "https://sg.linkedin.com/in/ashenwagachchi",
+      "title": "Ashen Wagachchi - Mistral AI",
+      "date": "2026-12-15T07:04:08.348229"
+    },
+    {
+      "url_key": "mistral-stock.com/valuation",
+      "title_key": "mistral ai valuation & market cap: €21b+ (funding history) | mistral ai stock",
+      "url": "https://mistral-stock.com/valuation",
+      "title": "Mistral AI Valuation & Market Cap: €21B+ (Funding History) | Mistral AI Stock",
+      "date": "2026-12-15T07:04:08.348229"
     }
   ],
   "words": [
@@ -1441,6 +1441,10 @@
     {
       "word": "distributed ledger",
       "date": "2026-12-14T07:04:30.309778"
+    },
+    {
+      "word": "vector database",
+      "date": "2026-12-15T07:04:08.348229"
     }
   ],
   "quotes": [
@@ -1668,7 +1672,12 @@
       "text": "The greatest danger of artificial intelligence is not that it will become malevolent, but that it will become competent.",
       "author": "Stuart Russell",
       "date": "2026-12-14T07:04:30.309778"
+    },
+    {
+      "text": "Growth is never by mere chance; it is the result of forces working together.",
+      "author": "Ginni Rometty",
+      "date": "2026-12-15T07:04:08.348229"
     }
   ],
-  "last_sent_date": "2026-12-14"
+  "last_sent_date": "2026-12-15"
 }
