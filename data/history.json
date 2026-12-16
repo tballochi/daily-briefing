@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "admiralmarkets.com/education/articles/shares/eutelsat-stock-analysis-october-2026",
-      "title_key": "eutelsat stock analysis: q1 revenues, oneweb and iris²",
-      "url": "https://admiralmarkets.com/education/articles/shares/eutelsat-stock-analysis-october-2026",
-      "title": "Eutelsat Stock Analysis: Q1 Revenues, OneWeb and IRIS²",
-      "date": "2026-10-17T06:06:46.698901"
-    },
-    {
-      "url_key": "secretsdedata.substack.com/p/emplois-victimes-dati-decroche-ia",
-      "title_key": "emplois victimes - dati décroche - ia à l'embauche - graphes anti-fraude - gemini 4 aragon - scaleway de combat…",
-      "url": "https://secretsdedata.substack.com/p/emplois-victimes-dati-decroche-ia",
-      "title": "Emplois victimes - Dati décroche - IA à l'embauche - Graphes anti-fraude - Gemini 4 Aragon - Scaleway de combat…",
-      "date": "2026-10-17T06:06:46.698901"
-    },
-    {
-      "url_key": "teamvismaleaseabike.com/race-report/news/van-belle-sprints-to-eighth-place-on-stage-four-of-tour-of-guangxi",
-      "title_key": "van belle sprints to eighth place on stage four of tour ...",
-      "url": "https://www.teamvismaleaseabike.com/race-report/news/van-belle-sprints-to-eighth-place-on-stage-four-of-tour-of-guangxi",
-      "title": "Van Belle sprints to eighth place on stage four of Tour ...",
-      "date": "2026-10-17T06:06:46.698901"
-    },
-    {
       "url_key": "instagram.com/reel/dehdysstxro",
       "title_key": "ai and blockchain are opening the door to new possibilities ...",
       "url": "https://www.instagram.com/reel/DehdYSsTXrO",
@@ -1259,13 +1238,30 @@
       "url": "https://mistral-stock.com/valuation",
       "title": "Mistral AI Valuation & Market Cap: €21B+ (Funding History) | Mistral AI Stock",
       "date": "2026-12-15T07:04:08.348229"
+    },
+    {
+      "url_key": "facebook.com/kale.logistics.solutions/posts/aviation-is-already-rewriting-the-rules-of-logistics-is-shipping-ready-to-take-n/1520006533614453",
+      "title_key": "what can shipping learn from ai in aviation and logistics ...",
+      "url": "https://www.facebook.com/kale.logistics.solutions/posts/aviation-is-already-rewriting-the-rules-of-logistics-is-shipping-ready-to-take-n/1520006533614453",
+      "title": "What Can Shipping Learn from AI in Aviation and Logistics ...",
+      "date": "2026-12-16T07:04:23.647943"
+    },
+    {
+      "url_key": "linkedin.com/posts/antoine-paulet-33821853_knowledgemanagement-continuousimprovement-activity-7537242843044794368-dyit",
+      "title_key": "antoine paulet's post",
+      "url": "https://www.linkedin.com/posts/antoine-paulet-33821853_knowledgemanagement-continuousimprovement-activity-7537242843044794368-dYIT",
+      "title": "Antoine PAULET's Post",
+      "date": "2026-12-16T07:04:23.647943"
+    },
+    {
+      "url_key": "welcometothejungle.com/en-gb/companies/cevalogistics/jobs/global-lead-ai-engineer_marseille",
+      "title_key": "global lead ai engineer - ceva logistics - freelance in marseille",
+      "url": "https://www.welcometothejungle.com/en-GB/companies/cevalogistics/jobs/global-lead-ai-engineer_marseille",
+      "title": "Global Lead AI engineer - CEVA Logistics - Freelance in Marseille",
+      "date": "2026-12-16T07:04:23.647943"
     }
   ],
   "words": [
-    {
-      "word": "idempotent",
-      "date": "2026-10-31T07:05:59.941178"
-    },
     {
       "word": "federated learning",
       "date": "2026-11-01T07:05:35.348956"
@@ -1445,14 +1441,13 @@
     {
       "word": "vector database",
       "date": "2026-12-15T07:04:08.348229"
+    },
+    {
+      "word": "idempotency",
+      "date": "2026-12-16T07:04:23.647943"
     }
   ],
   "quotes": [
-    {
-      "text": "The most dangerous phrase in the language is, “we’ve always done it this way.”",
-      "author": "Grace Hopper",
-      "date": "2026-10-31T07:05:59.941178"
-    },
     {
       "text": "If you are not embarrassed by the first version of your product, you’ve launched too late.",
       "author": "Reid Hoffman",
@@ -1677,7 +1672,12 @@
       "text": "Growth is never by mere chance; it is the result of forces working together.",
       "author": "Ginni Rometty",
       "date": "2026-12-15T07:04:08.348229"
+    },
+    {
+      "text": "Computers are a bicycle for our minds.",
+      "author": "Steve Jobs",
+      "date": "2026-12-16T07:04:23.647943"
     }
   ],
-  "last_sent_date": "2026-12-15"
+  "last_sent_date": "2026-12-16"
 }
