@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "instagram.com/reel/dehdysstxro",
-      "title_key": "ai and blockchain are opening the door to new possibilities ...",
-      "url": "https://www.instagram.com/reel/DehdYSsTXrO",
-      "title": "AI and blockchain are opening the door to new possibilities ...",
-      "date": "2026-10-18T06:06:44.903160"
-    },
-    {
-      "url_key": "facebook.com/hostingjournalist/posts/hostingjournalist-cloudhosting-scaleway-adds-milan-availability-zones-and-announ/1739332071536052",
-      "title_key": "scaleway has expanded its milan cloud region to three ...",
-      "url": "https://www.facebook.com/HostingJournalist/posts/hostingjournalist-cloudhosting-scaleway-adds-milan-availability-zones-and-announ/1739332071536052",
-      "title": "Scaleway has expanded its Milan cloud region to three ...",
-      "date": "2026-10-18T06:06:44.903160"
-    },
-    {
-      "url_key": "directory.startupluxembourg.com/companies/mistral_ai",
-      "title_key": "mistral ai company information, funding & investors",
-      "url": "https://directory.startupluxembourg.com/companies/mistral_ai",
-      "title": "Mistral AI company information, funding & investors",
-      "date": "2026-10-18T06:06:44.903160"
-    },
-    {
       "url_key": "thedigitalship.com/news/electronics-navigation/cma-cgm-takes-ai-voice-agents-to-20-countries-after-4000-customer-calls",
       "title_key": "cma cgm takes ai voice agents to 20 countries after 4,000 customer calls – digital ship",
       "url": "https://thedigitalship.com/news/electronics-navigation/cma-cgm-takes-ai-voice-agents-to-20-countries-after-4000-customer-calls",
@@ -1259,17 +1238,30 @@
       "url": "https://www.welcometothejungle.com/en-GB/companies/cevalogistics/jobs/global-lead-ai-engineer_marseille",
       "title": "Global Lead AI engineer - CEVA Logistics - Freelance in Marseille",
       "date": "2026-12-16T07:04:23.647943"
+    },
+    {
+      "url_key": "phaata.com/en/logistics-market/cma-cgm-pss-asia-north-europe-december-14-2026-62523.html",
+      "title_key": "cma cgm introduces new pss for asian cargo to northern europe from ...",
+      "url": "https://phaata.com/en/logistics-market/cma-cgm-pss-asia-north-europe-december-14-2026-62523.html",
+      "title": "CMA CGM Introduces New PSS for Asian Cargo to Northern Europe from ...",
+      "date": "2026-12-17T07:06:54.825600"
+    },
+    {
+      "url_key": "cma-cgm.com/local/united-arab-emirates/news/424/cma-cgm-uae-customer-advisory-67-2026-emergency-support-line-unavailable-on-18-december",
+      "title_key": "2026 - emergency support line unavailable on 18 december",
+      "url": "https://www.cma-cgm.com/local/united-arab-emirates/news/424/cma-cgm-uae-customer-advisory-67-2026-emergency-support-line-unavailable-on-18-december",
+      "title": "2026 - Emergency Support Line Unavailable on 18 December",
+      "date": "2026-12-17T07:06:54.825600"
+    },
+    {
+      "url_key": "cma-cgm.com/latest-news",
+      "title_key": "news | cma cgm group",
+      "url": "https://www.cma-cgm.com/latest-news",
+      "title": "News | CMA CGM Group",
+      "date": "2026-12-17T07:06:54.825600"
     }
   ],
   "words": [
-    {
-      "word": "federated learning",
-      "date": "2026-11-01T07:05:35.348956"
-    },
-    {
-      "word": "backpressure",
-      "date": "2026-11-02T07:05:46.987750"
-    },
     {
       "word": "webhook",
       "date": "2026-11-03T07:05:31.467040"
@@ -1445,19 +1437,13 @@
     {
       "word": "idempotency",
       "date": "2026-12-16T07:04:23.647943"
+    },
+    {
+      "word": "backpressure",
+      "date": "2026-12-17T07:06:54.825600"
     }
   ],
   "quotes": [
-    {
-      "text": "If you are not embarrassed by the first version of your product, you’ve launched too late.",
-      "author": "Reid Hoffman",
-      "date": "2026-11-01T07:05:35.348956"
-    },
-    {
-      "text": "If you can't measure it, you can't improve it.",
-      "author": "Peter Drucker",
-      "date": "2026-11-02T07:05:46.987750"
-    },
     {
       "text": "Our industry does not respect tradition—it respects innovation.",
       "author": "Satya Nadella",
@@ -1677,7 +1663,12 @@
       "text": "Computers are a bicycle for our minds.",
       "author": "Steve Jobs",
       "date": "2026-12-16T07:04:23.647943"
+    },
+    {
+      "text": "Innovation is saying no to 1,000 things.",
+      "author": "Steve Jobs",
+      "date": "2026-12-17T07:06:54.825600"
     }
   ],
-  "last_sent_date": "2026-12-16"
+  "last_sent_date": "2026-12-17"
 }
