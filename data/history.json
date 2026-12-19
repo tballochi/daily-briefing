@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "dealroom.co/news/163766-flying-whales-raises-90m-to-build-its-giant-cargo-airship-factory",
-      "title_key": "flying whales raises €90m to build its giant cargo airship ...",
-      "url": "https://dealroom.co/news/163766-flying-whales-raises-90m-to-build-its-giant-cargo-airship-factory",
-      "title": "Flying Whales raises €90M to build its giant cargo airship ...",
-      "date": "2026-10-20T06:04:11.675280"
-    },
-    {
-      "url_key": "investing.com/news/stock-market-news/openai-races-to-raise-30-bln-ahead-of-anthropic-ipo-reuters-reports-4958611",
-      "title_key": "openai races to raise $30 bln ahead of anthropic ipo, reuters reports",
-      "url": "https://www.investing.com/news/stock-market-news/openai-races-to-raise-30-bln-ahead-of-anthropic-ipo-reuters-reports-4958611",
-      "title": "OpenAI races to raise $30 bln ahead of Anthropic IPO, Reuters reports",
-      "date": "2026-10-20T06:04:11.675280"
-    },
-    {
-      "url_key": "uptech-media.com/dxc-partners-with-langchain-to-bring-governed-ai-agents-to-mission-critical-it-operations",
-      "title_key": "dxc partners with langchain to bring governed ai agents to mission-critical it operations - uptech media",
-      "url": "https://uptech-media.com/dxc-partners-with-langchain-to-bring-governed-ai-agents-to-mission-critical-it-operations",
-      "title": "DXC partners with LangChain to bring governed AI agents to mission-critical IT operations - UpTech Media",
-      "date": "2026-10-20T06:04:11.675280"
-    },
-    {
       "url_key": "splash247.com/euroafrica-rolls-out-syroco-voyage-optimisation-technology-fleetwide",
       "title_key": "euroafrica rolls out syroco voyage optimisation technology fleetwide - splash247",
       "url": "https://splash247.com/euroafrica-rolls-out-syroco-voyage-optimisation-technology-fleetwide",
@@ -1259,13 +1238,30 @@
       "url": "https://shipandbunker.com/news/apac/340035-cma-cgm-breaks-own-biomethanol-bunkering-record-with-8350-mt-delivery",
       "title": "CMA CGM Breaks Own Biomethanol Bunkering Record with 8,350 MT Delivery — Ship & Bunker",
       "date": "2026-12-18T07:06:23.905948"
+    },
+    {
+      "url_key": "actuia.com/en/topic/european-ai-sovereignty/page/2",
+      "title_key": "sovereignty and european ai — page 2",
+      "url": "https://www.actuia.com/en/topic/european-ai-sovereignty/page/2",
+      "title": "Sovereignty and European AI — page 2",
+      "date": "2026-12-19T07:06:34.018065"
+    },
+    {
+      "url_key": "worldairlinenews.com",
+      "title_key": "world airline news | your central hub for aviation press releases. photos powered by airlinersgallery.com images.",
+      "url": "https://worldairlinenews.com",
+      "title": "World Airline News | Your Central Hub for Aviation Press Releases.  Photos powered by AirlinersGallery.com Images.",
+      "date": "2026-12-19T07:06:34.018065"
+    },
+    {
+      "url_key": "freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
+      "title_key": "cma cgm in $1 billion pier 300 expansion at port of los angeles",
+      "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
+      "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
+      "date": "2026-12-19T07:06:34.018065"
     }
   ],
   "words": [
-    {
-      "word": "rate limiting",
-      "date": "2026-11-04T07:05:01.997674"
-    },
     {
       "word": "inference",
       "date": "2026-11-05T07:06:35.893872"
@@ -1441,14 +1437,13 @@
     {
       "word": "webhook",
       "date": "2026-12-18T07:06:23.905948"
+    },
+    {
+      "word": "rate limiting",
+      "date": "2026-12-19T07:06:34.018065"
     }
   ],
   "quotes": [
-    {
-      "text": "We are stubborn on vision but flexible on details.",
-      "author": "Jeff Bezos",
-      "date": "2026-11-04T07:05:01.997674"
-    },
     {
       "text": "Technology is a useful servant but a dangerous master.",
       "author": "Christian Lous Lange",
@@ -1668,7 +1663,12 @@
       "text": "The most dangerous phrase in the language is, “We’ve always done it this way.”",
       "author": "Grace Hopper",
       "date": "2026-12-18T07:06:23.905948"
+    },
+    {
+      "text": "Technology is best when it brings people together.",
+      "author": "Matt Mullenweg",
+      "date": "2026-12-19T07:06:34.018065"
     }
   ],
-  "last_sent_date": "2026-12-18"
+  "last_sent_date": "2026-12-19"
 }
