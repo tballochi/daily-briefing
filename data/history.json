@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "splash247.com/euroafrica-rolls-out-syroco-voyage-optimisation-technology-fleetwide",
-      "title_key": "euroafrica rolls out syroco voyage optimisation technology fleetwide - splash247",
-      "url": "https://splash247.com/euroafrica-rolls-out-syroco-voyage-optimisation-technology-fleetwide",
-      "title": "EuroAfrica rolls out Syroco voyage optimisation technology fleetwide - Splash247",
-      "date": "2026-10-21T06:03:45.139037"
-    },
-    {
-      "url_key": "shattered.io/what-changed-in-october-2026-two-new-model-families-one-week-apart",
-      "title_key": "what changed in october 2026: two new model families, one week apart",
-      "url": "https://shattered.io/what-changed-in-october-2026-two-new-model-families-one-week-apart",
-      "title": "What Changed in October 2026: Two New Model Families, One Week Apart",
-      "date": "2026-10-21T06:03:45.139037"
-    },
-    {
-      "url_key": "siliconangle.com/2026/10/15/servicenow-adds-ai-agent-controls-and-employee-automation-tools",
-      "title_key": "servicenow adds ai agent controls and employee automation tools",
-      "url": "https://siliconangle.com/2026/10/15/servicenow-adds-ai-agent-controls-and-employee-automation-tools",
-      "title": "ServiceNow adds AI agent controls and employee automation tools",
-      "date": "2026-10-21T06:03:45.139037"
-    },
-    {
       "url_key": "splash247.com/cma-cgm-puts-ai-on-the-phone-with-customers",
       "title_key": "cma cgm puts ai on the phone with customers - splash247",
       "url": "https://splash247.com/cma-cgm-puts-ai-on-the-phone-with-customers",
@@ -1259,6 +1238,27 @@
       "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
       "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
       "date": "2026-12-19T07:06:34.018065"
+    },
+    {
+      "url_key": "lesjeudis.com/offers/global-lead-ai-engineer-8c92a5ac",
+      "title_key": "global lead ai engineer — cma cgm | lesjeudis",
+      "url": "https://lesjeudis.com/offers/global-lead-ai-engineer-8c92a5ac",
+      "title": "Global Lead AI engineer — CMA CGM | LesJeudis",
+      "date": "2026-12-20T07:04:12.634643"
+    },
+    {
+      "url_key": "itbrief.com.au/story/github-says-copilot-fusion-max-beats-rivals-on-cost",
+      "title_key": "github says copilot fusion max beats rivals on cost",
+      "url": "https://itbrief.com.au/story/github-says-copilot-fusion-max-beats-rivals-on-cost",
+      "title": "GitHub says Copilot Fusion Max beats rivals on cost",
+      "date": "2026-12-20T07:04:12.634643"
+    },
+    {
+      "url_key": "joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
+      "title_key": "cma cgm backs $1 billion expansion of pier 300 terminal in los angeles | journal of commerce",
+      "url": "https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
+      "title": "CMA CGM backs $1 billion expansion of Pier 300 terminal in Los Angeles | Journal of Commerce",
+      "date": "2026-12-20T07:04:12.634643"
     }
   ],
   "words": [
@@ -1441,6 +1441,10 @@
     {
       "word": "rate limiting",
       "date": "2026-12-19T07:06:34.018065"
+    },
+    {
+      "word": "autoscaling",
+      "date": "2026-12-20T07:04:12.634643"
     }
   ],
   "quotes": [
@@ -1668,7 +1672,12 @@
       "text": "Technology is best when it brings people together.",
       "author": "Matt Mullenweg",
       "date": "2026-12-19T07:06:34.018065"
+    },
+    {
+      "text": "The most powerful tool we have is the ability to ask the right question.",
+      "author": "Satya Nadella",
+      "date": "2026-12-20T07:04:12.634643"
     }
   ],
-  "last_sent_date": "2026-12-19"
+  "last_sent_date": "2026-12-20"
 }
