@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "splash247.com/cma-cgm-puts-ai-on-the-phone-with-customers",
-      "title_key": "cma cgm puts ai on the phone with customers - splash247",
-      "url": "https://splash247.com/cma-cgm-puts-ai-on-the-phone-with-customers",
-      "title": "CMA CGM puts AI on the phone with customers - Splash247",
-      "date": "2026-10-22T06:06:55.357694"
-    },
-    {
-      "url_key": "technology.org/2026/10/22/best-ai-workflow-automation-tools",
-      "title_key": "9 best ai workflow automation tools for 2026",
-      "url": "https://www.technology.org/2026/10/22/best-ai-workflow-automation-tools",
-      "title": "9 Best AI Workflow Automation Tools for 2026",
-      "date": "2026-10-22T06:06:55.357694"
-    },
-    {
-      "url_key": "aimagazine.com/news/mistral-ai-sovereign-ai-and-a-21bn-valuation-push",
-      "title_key": "mistral ai: sovereign ai and a €21bn valuation push | ai magazine",
-      "url": "https://aimagazine.com/news/mistral-ai-sovereign-ai-and-a-21bn-valuation-push",
-      "title": "Mistral AI: Sovereign AI and a €21bn Valuation Push | AI Magazine",
-      "date": "2026-10-22T06:06:55.357694"
-    },
-    {
       "url_key": "facebook.com/hellenicshippingnews/posts/ports-are-scaling-ai-heres-how-to-make-it-deliver/1738077531654336",
       "title_key": "ports are scaling ai. here's how to make it deliver https:// ...",
       "url": "https://www.facebook.com/HELLENICSHIPPINGNEWS/posts/ports-are-scaling-ai-heres-how-to-make-it-deliver/1738077531654336",
@@ -1259,13 +1238,30 @@
       "url": "https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
       "title": "CMA CGM backs $1 billion expansion of Pier 300 terminal in Los Angeles | Journal of Commerce",
       "date": "2026-12-20T07:04:12.634643"
+    },
+    {
+      "url_key": "pmc.ncbi.nlm.nih.gov/articles/pmc13877059",
+      "title_key": "data-driven transformation in the maritime industry: core problems, innovations and conditions",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877059",
+      "title": "Data-driven transformation in the maritime industry: Core problems, innovations and conditions",
+      "date": "2026-12-21T07:04:01.193734"
+    },
+    {
+      "url_key": "flexport.com/blog/flexport-names-nathan-phillips-general-manager-vietnam-cambodia",
+      "title_key": "flexport names nathan phillips general manager of vietnam & cambodia | flexport",
+      "url": "https://www.flexport.com/blog/flexport-names-nathan-phillips-general-manager-vietnam-cambodia",
+      "title": "Flexport Names Nathan Phillips General Manager of Vietnam & Cambodia | Flexport",
+      "date": "2026-12-21T07:04:01.193734"
+    },
+    {
+      "url_key": "linkedin.com/pulse/scaling-europe-daily-1612-seb-johnson--eb4ee",
+      "title_key": "scaling europe daily - 16.12.",
+      "url": "https://www.linkedin.com/pulse/scaling-europe-daily-1612-seb-johnson--eb4ee",
+      "title": "Scaling Europe Daily - 16.12.",
+      "date": "2026-12-21T07:04:01.193734"
     }
   ],
   "words": [
-    {
-      "word": "inference",
-      "date": "2026-11-05T07:06:35.893872"
-    },
     {
       "word": "gossip protocol",
       "date": "2026-11-06T07:05:00.606943"
@@ -1445,14 +1441,13 @@
     {
       "word": "autoscaling",
       "date": "2026-12-20T07:04:12.634643"
+    },
+    {
+      "word": "inference",
+      "date": "2026-12-21T07:04:01.193734"
     }
   ],
   "quotes": [
-    {
-      "text": "Technology is a useful servant but a dangerous master.",
-      "author": "Christian Lous Lange",
-      "date": "2026-11-05T07:06:35.893872"
-    },
     {
       "text": "The internet is the most important single development in the history of human communication since the invention of the printing press.",
       "author": "Tim Berners-Lee",
@@ -1677,7 +1672,12 @@
       "text": "The most powerful tool we have is the ability to ask the right question.",
       "author": "Satya Nadella",
       "date": "2026-12-20T07:04:12.634643"
+    },
+    {
+      "text": "We are stubborn on vision but flexible on details.",
+      "author": "Jeff Bezos",
+      "date": "2026-12-21T07:04:01.193734"
     }
   ],
-  "last_sent_date": "2026-12-20"
+  "last_sent_date": "2026-12-21"
 }
