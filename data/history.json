@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "facebook.com/hellenicshippingnews/posts/ports-are-scaling-ai-heres-how-to-make-it-deliver/1738077531654336",
-      "title_key": "ports are scaling ai. here's how to make it deliver https:// ...",
-      "url": "https://www.facebook.com/HELLENICSHIPPINGNEWS/posts/ports-are-scaling-ai-heres-how-to-make-it-deliver/1738077531654336",
-      "title": "Ports Are Scaling AI. Here's How to Make It Deliver https:// ...",
-      "date": "2026-10-23T06:06:16.176312"
-    },
-    {
-      "url_key": "thedigitalship.com/news/electronics-navigation/orbitmi-warns-digital-fatigue-is-undermining-maritime-ai-adoption",
-      "title_key": "orbitmi warns digital fatigue is undermining maritime ai adoption – digital ship",
-      "url": "https://thedigitalship.com/news/electronics-navigation/orbitmi-warns-digital-fatigue-is-undermining-maritime-ai-adoption",
-      "title": "OrbitMI warns digital fatigue is undermining maritime AI adoption – Digital Ship",
-      "date": "2026-10-23T06:06:16.176312"
-    },
-    {
-      "url_key": "capitalfordefense.com/deals",
-      "title_key": "defense investment activity - defense capital dashboard",
-      "url": "https://capitalfordefense.com/deals",
-      "title": "Defense Investment Activity - Defense Capital Dashboard",
-      "date": "2026-10-23T06:06:16.176312"
-    },
-    {
       "url_key": "thedigitalship.com/news/electronics-navigation/nor-shipping-2027-adds-dedicated-ai-and-smart-ports-programmes",
       "title_key": "nor-shipping 2027 adds dedicated ai and smart ports programmes – digital ship",
       "url": "https://thedigitalship.com/news/electronics-navigation/nor-shipping-2027-adds-dedicated-ai-and-smart-ports-programmes",
@@ -1259,17 +1238,30 @@
       "url": "https://www.linkedin.com/pulse/scaling-europe-daily-1612-seb-johnson--eb4ee",
       "title": "Scaling Europe Daily - 16.12.",
       "date": "2026-12-21T07:04:01.193734"
+    },
+    {
+      "url_key": "tavily.com/knowledge/company/jmnuwlutxjrr",
+      "title_key": "cgm gruppi elettrogeni srl",
+      "url": "https://tavily.com/knowledge/company/jMNuwLUTxjrr",
+      "title": "CGM gruppi elettrogeni SRL",
+      "date": "2026-12-22T07:07:10.413110"
+    },
+    {
+      "url_key": "scalingeurope.substack.com/p/scaling-europe-daily-1612",
+      "title_key": "scaling europe daily - 16.12. - scaling europe daily",
+      "url": "https://scalingeurope.substack.com/p/scaling-europe-daily-1612",
+      "title": "Scaling Europe Daily - 16.12. - Scaling Europe Daily",
+      "date": "2026-12-22T07:07:10.413110"
+    },
+    {
+      "url_key": "inboundlogistics.com/articles/in-brief-new-services-and-solutions-1126",
+      "title_key": "in brief: new services and solutions | inbound logistics",
+      "url": "https://www.inboundlogistics.com/articles/in-brief-new-services-and-solutions-1126",
+      "title": "IN BRIEF: New Services and Solutions | Inbound Logistics",
+      "date": "2026-12-22T07:07:10.413110"
     }
   ],
   "words": [
-    {
-      "word": "gossip protocol",
-      "date": "2026-11-06T07:05:00.606943"
-    },
-    {
-      "word": "dry run",
-      "date": "2026-11-07T07:02:39.823315"
-    },
     {
       "word": "sandboxing",
       "date": "2026-11-08T07:04:10.982980"
@@ -1445,19 +1437,13 @@
     {
       "word": "inference",
       "date": "2026-12-21T07:04:01.193734"
+    },
+    {
+      "word": "gossip protocol",
+      "date": "2026-12-22T07:07:10.413110"
     }
   ],
   "quotes": [
-    {
-      "text": "The internet is the most important single development in the history of human communication since the invention of the printing press.",
-      "author": "Tim Berners-Lee",
-      "date": "2026-11-06T07:05:00.606943"
-    },
-    {
-      "text": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
-      "author": "Steve Jobs",
-      "date": "2026-11-07T07:02:39.823315"
-    },
     {
       "text": "Every once in a while, a new technology, an old problem, and a big idea turn into an innovation.",
       "author": "Dean Kamen",
@@ -1677,7 +1663,12 @@
       "text": "We are stubborn on vision but flexible on details.",
       "author": "Jeff Bezos",
       "date": "2026-12-21T07:04:01.193734"
+    },
+    {
+      "text": "The Internet is the most important single development in the history of humanity.",
+      "author": "John Naisbitt",
+      "date": "2026-12-22T07:07:10.413110"
     }
   ],
-  "last_sent_date": "2026-12-21"
+  "last_sent_date": "2026-12-22"
 }
