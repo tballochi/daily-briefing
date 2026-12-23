@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "thedigitalship.com/news/electronics-navigation/nor-shipping-2027-adds-dedicated-ai-and-smart-ports-programmes",
-      "title_key": "nor-shipping 2027 adds dedicated ai and smart ports programmes – digital ship",
-      "url": "https://thedigitalship.com/news/electronics-navigation/nor-shipping-2027-adds-dedicated-ai-and-smart-ports-programmes",
-      "title": "Nor-Shipping 2027 adds dedicated AI and smart ports programmes – Digital Ship",
-      "date": "2026-10-24T06:05:00.322426"
-    },
-    {
-      "url_key": "cloud.google.com/blog/products/ai-machine-learning/claude-opus-55-and-claude-sonnet-55-available-in-antigravity",
-      "title_key": "claude opus 5.5 and claude sonnet 5.5 available in antigravity | google cloud blog",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/claude-opus-55-and-claude-sonnet-55-available-in-antigravity",
-      "title": "Claude Opus 5.5 and Claude Sonnet 5.5 available in Antigravity | Google Cloud Blog",
-      "date": "2026-10-24T06:05:00.322426"
-    },
-    {
-      "url_key": "cyprusshippingnews.com/2026/10/19/zoominfo-launches-native-integration-with-n8n-through-gtm-ai",
-      "title_key": "zoominfo launches native integration with n8n through gtm.ai - cyprus shipping news",
-      "url": "https://cyprusshippingnews.com/2026/10/19/zoominfo-launches-native-integration-with-n8n-through-gtm-ai",
-      "title": "ZoomInfo launches Native Integration with n8n through GTM.AI - Cyprus Shipping News",
-      "date": "2026-10-24T06:05:00.322426"
-    },
-    {
       "url_key": "cyclinguptodate.com/cycling/we-have-to-be-on-the-same-page-jorgenson-highlights-need-for-unity-after-riders-protest-amid-cycling-safety-concerns",
       "title_key": "\"we have to be on the same page\" - jorgenson highlights need for unity after riders protest amid cycling safety concerns",
       "url": "https://cyclinguptodate.com/cycling/we-have-to-be-on-the-same-page-jorgenson-highlights-need-for-unity-after-riders-protest-amid-cycling-safety-concerns",
@@ -1259,6 +1238,27 @@
       "url": "https://www.inboundlogistics.com/articles/in-brief-new-services-and-solutions-1126",
       "title": "IN BRIEF: New Services and Solutions | Inbound Logistics",
       "date": "2026-12-22T07:07:10.413110"
+    },
+    {
+      "url_key": "wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a",
+      "title_key": "exclusive | shipping giant cma cgm plans $1 billion upgrade at port of los angeles - wsj",
+      "url": "https://www.wsj.com/logistics-report/shipping-giant-cma-cgm-plans-1-billion-upgrade-at-port-of-los-angeles-90a5054a",
+      "title": "Exclusive | Shipping Giant CMA CGM Plans $1 Billion Upgrade at Port of Los Angeles - WSJ",
+      "date": "2026-12-23T07:03:33.883980"
+    },
+    {
+      "url_key": "openai.com/index/introducing-gpt-live-1-2",
+      "title_key": "introducing gpt-live-1.2 with full-duplex video | openai",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video | OpenAI",
+      "date": "2026-12-23T07:03:33.883980"
+    },
+    {
+      "url_key": "marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+      "title_key": "best ai agent frameworks in 2026: langgraph, openai agents sdk, pydantic ai, mastra - marktechpost",
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+      "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+      "date": "2026-12-23T07:03:33.883980"
     }
   ],
   "words": [
@@ -1441,6 +1441,10 @@
     {
       "word": "gossip protocol",
       "date": "2026-12-22T07:07:10.413110"
+    },
+    {
+      "word": "observability",
+      "date": "2026-12-23T07:03:33.883980"
     }
   ],
   "quotes": [
@@ -1668,7 +1672,12 @@
       "text": "The Internet is the most important single development in the history of humanity.",
       "author": "John Naisbitt",
       "date": "2026-12-22T07:07:10.413110"
+    },
+    {
+      "text": "Technology should improve lives, not replace them.",
+      "author": "Tim Cook",
+      "date": "2026-12-23T07:03:33.883980"
     }
   ],
-  "last_sent_date": "2026-12-22"
+  "last_sent_date": "2026-12-23"
 }
