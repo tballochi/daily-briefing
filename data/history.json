@@ -1259,17 +1259,30 @@
       "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks",
       "title": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
       "date": "2026-12-23T07:03:33.883980"
+    },
+    {
+      "url_key": "instagram.com/p/dhcozm5jssx",
+      "title_key": "equate petrochemical company on instagram: \"at equate, we believe strong partnerships turn shared commitments into meaningful action. amid regio…\"",
+      "url": "https://www.instagram.com/p/DhCozm5jSSX",
+      "title": "EQUATE Petrochemical Company on Instagram: \"At EQUATE, we believe strong partnerships turn shared commitments into meaningful action. Amid regio…\"",
+      "date": "2026-12-24T07:04:16.427446"
+    },
+    {
+      "url_key": "akta.pro/company-profiles/000000h/mistral-ai",
+      "title_key": "mistral ai company profile: firmographics, business model, customers, competitors | akta.pro",
+      "url": "https://akta.pro/company-profiles/000000h/mistral-ai",
+      "title": "Mistral AI company profile: firmographics, business model, customers, competitors | akta.pro",
+      "date": "2026-12-24T07:04:16.427446"
+    },
+    {
+      "url_key": "secretsdedata.substack.com/p/cachez-ce-roi-orchestration-agentic",
+      "title_key": "cachez ce roi - orchestration agentic - flotte cma cgm - wiki percé - adieu saas - ia au travail - mystère des tokens - iannée 5...",
+      "url": "https://secretsdedata.substack.com/p/cachez-ce-roi-orchestration-agentic",
+      "title": "Cachez ce ROI - Orchestration agentic - Flotte CMA CGM - Wiki percé - Adieu SaaS - IA au travail - Mystère des tokens - IAnnée 5...",
+      "date": "2026-12-24T07:04:16.427446"
     }
   ],
   "words": [
-    {
-      "word": "sandboxing",
-      "date": "2026-11-08T07:04:10.982980"
-    },
-    {
-      "word": "payload",
-      "date": "2026-11-09T07:02:46.902792"
-    },
     {
       "word": "vectorization",
       "date": "2026-11-10T07:03:32.763565"
@@ -1445,19 +1458,13 @@
     {
       "word": "observability",
       "date": "2026-12-23T07:03:33.883980"
+    },
+    {
+      "word": "dead‑letter queue",
+      "date": "2026-12-24T07:04:16.427446"
     }
   ],
   "quotes": [
-    {
-      "text": "Every once in a while, a new technology, an old problem, and a big idea turn into an innovation.",
-      "author": "Dean Kamen",
-      "date": "2026-11-08T07:04:10.982980"
-    },
-    {
-      "text": "The power of the Web is in its universality.",
-      "author": "Tim Berners‑Lee",
-      "date": "2026-11-09T07:02:46.902792"
-    },
     {
       "text": "The biggest risk is not taking any risk.",
       "author": "Mark Zuckerberg",
@@ -1677,7 +1684,12 @@
       "text": "Technology should improve lives, not replace them.",
       "author": "Tim Cook",
       "date": "2026-12-23T07:03:33.883980"
+    },
+    {
+      "text": "Our industry does not respect tradition — it respects innovation.",
+      "author": "Satya Nadella",
+      "date": "2026-12-24T07:04:16.427446"
     }
   ],
-  "last_sent_date": "2026-12-23"
+  "last_sent_date": "2026-12-24"
 }
