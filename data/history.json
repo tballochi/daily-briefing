@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "cyclinguptodate.com/cycling/we-have-to-be-on-the-same-page-jorgenson-highlights-need-for-unity-after-riders-protest-amid-cycling-safety-concerns",
-      "title_key": "\"we have to be on the same page\" - jorgenson highlights need for unity after riders protest amid cycling safety concerns",
-      "url": "https://cyclinguptodate.com/cycling/we-have-to-be-on-the-same-page-jorgenson-highlights-need-for-unity-after-riders-protest-amid-cycling-safety-concerns",
-      "title": "\"We have to be on the same page\" - Jorgenson highlights need for unity after riders protest amid cycling safety concerns",
-      "date": "2026-10-25T07:05:34.968287"
-    },
-    {
-      "url_key": "facebook.com/jotdar/posts/introducing-jahaji-fleet-intelligenceai-powered-intelligence-is-coming-to-bangla/28719698284354913",
-      "title_key": "\"introducing jahaji fleet intelligence\" ai-powered ...",
-      "url": "https://www.facebook.com/jotdar/posts/introducing-jahaji-fleet-intelligenceai-powered-intelligence-is-coming-to-bangla/28719698284354913",
-      "title": "\"Introducing JAHAJI FLEET INTELLIGENCE\" AI-powered ...",
-      "date": "2026-10-25T07:05:34.968287"
-    },
-    {
-      "url_key": "fptsoftware.com/newsroom/news-and-press-releases/news/fpt-and-zebox-advance-open-innovation-through-challenge-for-impact-vietnam",
-      "title_key": "fpt and zebox advance open innovation through challenge for impact vietnam | fpt software",
-      "url": "https://fptsoftware.com/newsroom/news-and-press-releases/news/fpt-and-zebox-advance-open-innovation-through-challenge-for-impact-vietnam",
-      "title": "FPT and ZEBOX Advance Open Innovation Through Challenge For Impact Vietnam | FPT Software",
-      "date": "2026-10-25T07:05:34.968287"
-    },
-    {
       "url_key": "airtrain.ai/business/mistral-ai-valuation-shifts-and-llama-4-benchmark-disputes",
       "title_key": "mistral ai valuation shifts and llama 4 benchmark disputes",
       "url": "https://airtrain.ai/business/mistral-ai-valuation-shifts-and-llama-4-benchmark-disputes",
@@ -1280,13 +1259,30 @@
       "url": "https://secretsdedata.substack.com/p/cachez-ce-roi-orchestration-agentic",
       "title": "Cachez ce ROI - Orchestration agentic - Flotte CMA CGM - Wiki percé - Adieu SaaS - IA au travail - Mystère des tokens - IAnnée 5...",
       "date": "2026-12-24T07:04:16.427446"
+    },
+    {
+      "url_key": "last30days.ai/research/mistral",
+      "title_key": "mistral ai — community opinion & discussion (december 2026)",
+      "url": "https://last30days.ai/research/mistral",
+      "title": "Mistral AI — Community Opinion & Discussion (December 2026)",
+      "date": "2026-12-25T07:04:17.830810"
+    },
+    {
+      "url_key": "instagram.com/p/dhf7d2afbgg",
+      "title_key": "jerome dupouy • ia pour tpe & pme on instagram: \"mistral ai, la start-up française d'ia, a annoncé le 17 décembre 2026 deux modèles en préversion : m…\"",
+      "url": "https://www.instagram.com/p/DhF7D2aFBGg",
+      "title": "Jerome DUPOUY • IA pour TPE & PME on Instagram: \"Mistral AI, la start-up française d'IA, a annoncé le 17 décembre 2026 deux modèles en préversion : M…\"",
+      "date": "2026-12-25T07:04:17.830810"
+    },
+    {
+      "url_key": "tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million",
+      "title_key": "mistral 5 flash and nano: 422b open weights, $0.21/m",
+      "url": "https://tech-insider.org/mistral-5-flash-nano-open-weights-nvidia-422b-95b-0-21-per-million",
+      "title": "Mistral 5 Flash and Nano: 422B Open Weights, $0.21/M",
+      "date": "2026-12-25T07:04:17.830810"
     }
   ],
   "words": [
-    {
-      "word": "vectorization",
-      "date": "2026-11-10T07:03:32.763565"
-    },
     {
       "word": "profiling",
       "date": "2026-11-11T07:04:13.584301"
@@ -1462,14 +1458,13 @@
     {
       "word": "dead‑letter queue",
       "date": "2026-12-24T07:04:16.427446"
+    },
+    {
+      "word": "hyperparameter",
+      "date": "2026-12-25T07:04:17.830810"
     }
   ],
   "quotes": [
-    {
-      "text": "The biggest risk is not taking any risk.",
-      "author": "Mark Zuckerberg",
-      "date": "2026-11-10T07:03:32.763565"
-    },
     {
       "text": "If you think good architecture is expensive, try bad architecture.",
       "author": "Brian Foote",
@@ -1689,7 +1684,12 @@
       "text": "Our industry does not respect tradition — it respects innovation.",
       "author": "Satya Nadella",
       "date": "2026-12-24T07:04:16.427446"
+    },
+    {
+      "text": "Technology is best when it brings people together.",
+      "author": "Matt Mullenweg",
+      "date": "2026-12-25T07:04:17.830810"
     }
   ],
-  "last_sent_date": "2026-12-24"
+  "last_sent_date": "2026-12-25"
 }
