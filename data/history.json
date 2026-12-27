@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "major-prepa.com/eco-droit/mistral-ai-veritable-concurrent-geants-americains",
-      "title_key": "mistral ai : quel poids face aux géants américains et chinois ?",
-      "url": "https://major-prepa.com/eco-droit/mistral-ai-veritable-concurrent-geants-americains",
-      "title": "Mistral AI : quel poids face aux géants américains et chinois ?",
-      "date": "2026-10-27T07:04:58.319135"
-    },
-    {
-      "url_key": "fr.jooble.org/jdp/1520687004060908520",
-      "title_key": "mdi deployment lead chez mccain – france",
-      "url": "https://fr.jooble.org/jdp/1520687004060908520",
-      "title": "MDI Deployment Lead chez McCain – France",
-      "date": "2026-10-27T07:04:58.319135"
-    },
-    {
-      "url_key": "marinelink.com/news/maritime-ai-logistics-startups-win-zebox-543789",
-      "title_key": "maritime ai and logistics startups win zebox",
-      "url": "https://www.marinelink.com/news/maritime-ai-logistics-startups-win-zebox-543789",
-      "title": "Maritime AI And Logistics Startups Win ZEBOX",
-      "date": "2026-10-27T07:04:58.319135"
-    },
-    {
       "url_key": "facebook.com/aberdeenbusinessnews/posts/aberdeen-based-offshore-logistics-firm-asco-has-announced-an-183-million-investm/1795118479286305",
       "title_key": "aberdeen-based offshore logistics firm asco has ...",
       "url": "https://www.facebook.com/AberdeenBusinessNews/posts/aberdeen-based-offshore-logistics-firm-asco-has-announced-an-183-million-investm/1795118479286305",
@@ -1280,13 +1259,30 @@
       "url": "https://projetcelsius.com/en/blog/why-is-mistral-ai-called-mistral",
       "title": "Why is Mistral AI called Mistral? Origin of the name",
       "date": "2026-12-26T07:02:54.433587"
+    },
+    {
+      "url_key": "mistral.ai",
+      "title_key": "mistral | #1 in sovereign ai: frontier open models you own",
+      "url": "https://mistral.ai",
+      "title": "Mistral | #1 in Sovereign AI: Frontier Open Models You Own",
+      "date": "2026-12-27T07:03:11.493423"
+    },
+    {
+      "url_key": "agent5.news/news/agents-products/best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra-ea102e36-d9be-4243-9771-3d003601f107",
+      "title_key": "four ai agent frameworks compared for 2026 development | agent5",
+      "url": "https://agent5.news/news/agents-products/best-ai-agent-frameworks-in-2026-langgraph-openai-agents-sdk-pydantic-ai-mastra-ea102e36-d9be-4243-9771-3d003601f107",
+      "title": "Four AI agent frameworks compared for 2026 development | Agent5",
+      "date": "2026-12-27T07:03:11.493423"
+    },
+    {
+      "url_key": "aiwiki.ai/wiki/mistral_discovery",
+      "title_key": "mistral discovery | ai wiki",
+      "url": "https://aiwiki.ai/wiki/mistral_discovery",
+      "title": "Mistral Discovery | AI Wiki",
+      "date": "2026-12-27T07:03:11.493423"
     }
   ],
   "words": [
-    {
-      "word": "profiling",
-      "date": "2026-11-11T07:04:13.584301"
-    },
     {
       "word": "homomorphic encryption",
       "date": "2026-11-12T07:03:30.893654"
@@ -1466,14 +1462,13 @@
     {
       "word": "sandboxing",
       "date": "2026-12-26T07:02:54.433587"
+    },
+    {
+      "word": "vector search",
+      "date": "2026-12-27T07:03:11.493423"
     }
   ],
   "quotes": [
-    {
-      "text": "If you think good architecture is expensive, try bad architecture.",
-      "author": "Brian Foote",
-      "date": "2026-11-11T07:04:13.584301"
-    },
     {
       "text": "Your brand is what other people say about you when you’re not in the room.",
       "author": "Jeff Bezos",
@@ -1698,7 +1693,12 @@
       "text": "The best way to predict the future is to invent it.",
       "author": "Alan Kay",
       "date": "2026-12-26T07:02:54.433587"
+    },
+    {
+      "text": "The only way to do great work is to love what you do.",
+      "author": "Steve Jobs",
+      "date": "2026-12-27T07:03:11.493423"
     }
   ],
-  "last_sent_date": "2026-12-26"
+  "last_sent_date": "2026-12-27"
 }
