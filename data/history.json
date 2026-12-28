@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "facebook.com/aberdeenbusinessnews/posts/aberdeen-based-offshore-logistics-firm-asco-has-announced-an-183-million-investm/1795118479286305",
-      "title_key": "aberdeen-based offshore logistics firm asco has ...",
-      "url": "https://www.facebook.com/AberdeenBusinessNews/posts/aberdeen-based-offshore-logistics-firm-asco-has-announced-an-183-million-investm/1795118479286305",
-      "title": "Aberdeen-based offshore logistics firm Asco has ...",
-      "date": "2026-10-28T07:05:59.791663"
-    },
-    {
-      "url_key": "linkedin.com/pulse/cma-cgms-transformation-strategy-fix-process-before-yang-chen-%e9%99%88%e6%b4%8b--y6c3c",
-      "title_key": "cma cgm’s transformation strategy: fix the process before automating it",
-      "url": "https://www.linkedin.com/pulse/cma-cgms-transformation-strategy-fix-process-before-yang-chen-%E9%99%88%E6%B4%8B--y6c3c",
-      "title": "CMA CGM’s Transformation Strategy: Fix the Process Before Automating It",
-      "date": "2026-10-28T07:05:59.791663"
-    },
-    {
-      "url_key": "facebook.com/andrew.schwabe/posts/today-im-speaking-at-containerdays-in-singapore-if-you-are-in-town-stop-by-and-w/10245569431353932",
-      "title_key": "containerdays singapore 2026 ai governance talk",
-      "url": "https://www.facebook.com/andrew.schwabe/posts/today-im-speaking-at-containerdays-in-singapore-if-you-are-in-town-stop-by-and-w/10245569431353932",
-      "title": "Containerdays Singapore 2026 AI governance talk",
-      "date": "2026-10-28T07:05:59.791663"
-    },
-    {
       "url_key": "x.com/phillipm61/status/2114459861157302591",
       "title_key": "phillip martindale on x: \"@vismaleaseabike @richardplugge @visma @cervelo @nike @skodaautonews @rabobank @mistralai @philips @asmlcompany @nvidia @bookingcom @orsted @adyen visma is stepping back as title sponsor for 2027 (remaining as a secondary partner), the team is provisionally registered wit… / x",
       "url": "https://x.com/phillipm61/status/2114459861157302591",
@@ -1280,13 +1259,30 @@
       "url": "https://aiwiki.ai/wiki/mistral_discovery",
       "title": "Mistral Discovery | AI Wiki",
       "date": "2026-12-27T07:03:11.493423"
+    },
+    {
+      "url_key": "toolfolio.com/articles/what-is-openai-gpt-live-1-2-full-duplex-video-voice-mode-pricing-free-limits-and-gpt-live-1-2-vs-gemini-4-live",
+      "title_key": "what is gpt-live-1.2? pricing, free limits vs gemini 4 live | toolfolio",
+      "url": "https://toolfolio.com/articles/what-is-openai-gpt-live-1-2-full-duplex-video-voice-mode-pricing-free-limits-and-gpt-live-1-2-vs-gemini-4-live",
+      "title": "What Is GPT-Live-1.2? Pricing, Free Limits vs Gemini 4 Live | Toolfolio",
+      "date": "2026-12-28T07:03:37.668309"
+    },
+    {
+      "url_key": "aryanpegwar.medium.com/one-third-the-cost-zero-extra-memory-why-github-copilot-fusion-muse-ember-1-1-968491d361c3",
+      "title_key": "medium",
+      "url": "https://aryanpegwar.medium.com/one-third-the-cost-zero-extra-memory-why-github-copilot-fusion-muse-ember-1-1-968491d361c3",
+      "title": "Medium",
+      "date": "2026-12-28T07:03:37.668309"
+    },
+    {
+      "url_key": "usedby.ai/case-studies/cma-cgm-happyrobot",
+      "title_key": "how cma cgm uses happyrobot | usedby.ai",
+      "url": "https://www.usedby.ai/case-studies/cma-cgm-happyrobot",
+      "title": "How CMA CGM uses HappyRobot | UsedBy.ai",
+      "date": "2026-12-28T07:03:37.668309"
     }
   ],
   "words": [
-    {
-      "word": "homomorphic encryption",
-      "date": "2026-11-12T07:03:30.893654"
-    },
     {
       "word": "event sourcing",
       "date": "2026-11-13T07:04:22.705962"
@@ -1466,14 +1462,13 @@
     {
       "word": "vector search",
       "date": "2026-12-27T07:03:11.493423"
+    },
+    {
+      "word": "homomorphic encryption",
+      "date": "2026-12-28T07:03:37.668309"
     }
   ],
   "quotes": [
-    {
-      "text": "Your brand is what other people say about you when you’re not in the room.",
-      "author": "Jeff Bezos",
-      "date": "2026-11-12T07:03:30.893654"
-    },
     {
       "text": "We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.",
       "author": "Bill Gates",
@@ -1698,7 +1693,12 @@
       "text": "The only way to do great work is to love what you do.",
       "author": "Steve Jobs",
       "date": "2026-12-27T07:03:11.493423"
+    },
+    {
+      "text": "The power of the Web is in its universality.",
+      "author": "Tim Berners-Lee",
+      "date": "2026-12-28T07:03:37.668309"
     }
   ],
-  "last_sent_date": "2026-12-27"
+  "last_sent_date": "2026-12-28"
 }
