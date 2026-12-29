@@ -1,48 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "x.com/phillipm61/status/2114459861157302591",
-      "title_key": "phillip martindale on x: \"@vismaleaseabike @richardplugge @visma @cervelo @nike @skodaautonews @rabobank @mistralai @philips @asmlcompany @nvidia @bookingcom @orsted @adyen visma is stepping back as title sponsor for 2027 (remaining as a secondary partner), the team is provisionally registered wit… / x",
-      "url": "https://x.com/phillipm61/status/2114459861157302591",
-      "title": "Phillip Martindale on X: \"@vismaleaseabike @RichardPlugge @visma @cervelo @Nike @skodaautonews @Rabobank @MistralAI @Philips @ASMLcompany @nvidia @bookingcom @Orsted @Adyen Visma is stepping back as title sponsor for 2027 (remaining as a secondary partner), the team is provisionally registered wit… / X",
-      "date": "2026-10-29T07:04:05.213060"
-    },
-    {
-      "url_key": "thenextcloud.co/2026/10/26/who-holds-the-keys",
-      "title_key": "who holds the keys - the next cloud",
-      "url": "https://thenextcloud.co/2026/10/26/who-holds-the-keys",
-      "title": "Who Holds the Keys - The Next Cloud",
-      "date": "2026-10-29T07:04:05.213060"
-    },
-    {
-      "url_key": "tracxn.com/d/companies/mistral-ai/__slzq7rzxlyqqa97jtpwo09jldeb76rvjvb306ohciwu/funding-and-investors",
-      "title_key": "mistral ai - 2026 funding rounds & list of investors - tracxn",
-      "url": "https://tracxn.com/d/companies/mistral-ai/__SLZq7rzxLYqqA97jtPwO09jLDeb76RVJVb306OhciWU/funding-and-investors",
-      "title": "Mistral AI - 2026 Funding Rounds & List of Investors - Tracxn",
-      "date": "2026-10-29T07:04:05.213060"
-    },
-    {
-      "url_key": "marinelink.com/news/electric-container-barge-launched-vietnam-543992",
-      "title_key": "electric container barge launched in vietnam - marine news magazine",
-      "url": "https://www.marinelink.com/news/electric-container-barge-launched-vietnam-543992",
-      "title": "Electric Container Barge Launched In Vietnam - Marine News Magazine",
-      "date": "2026-10-30T07:02:35.745778"
-    },
-    {
-      "url_key": "tech-insider.org/au/openai-gpt-6-models-google-cloud-model-garden-2026",
-      "title_key": "openai models on google cloud: 3 gpt-6 previews [2026]",
-      "url": "https://tech-insider.org/au/openai-gpt-6-models-google-cloud-model-garden-2026",
-      "title": "OpenAI Models on Google Cloud: 3 GPT-6 Previews [2026]",
-      "date": "2026-10-30T07:02:35.745778"
-    },
-    {
-      "url_key": "reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29",
-      "title_key": "deepseek, moonshot used openai's gpt-6 astra to train latest models, the information reports | reuters",
-      "url": "https://www.reuters.com/technology/deepseek-moonshot-used-openais-gpt-6-astra-train-latest-models-information-2026-10-29",
-      "title": "DeepSeek, Moonshot used OpenAI's GPT-6 Astra to train latest models, The Information reports | Reuters",
-      "date": "2026-10-30T07:02:35.745778"
-    },
-    {
       "url_key": "jobs.cmacgm-group.com/cmacgm/job/ai-deployment-strategist-agent-builder/593209-en_gb",
       "title_key": "ai deployment strategist - agent builder job details | cma cgm",
       "url": "https://jobs.cmacgm-group.com/CMACGM/job/AI-Deployment-Strategist-Agent-Builder/593209-en_GB",
@@ -1280,17 +1238,30 @@
       "url": "https://www.usedby.ai/case-studies/cma-cgm-happyrobot",
       "title": "How CMA CGM uses HappyRobot | UsedBy.ai",
       "date": "2026-12-28T07:03:37.668309"
+    },
+    {
+      "url_key": "facebook.com/goldminemanagement/posts/this-crane-moved-3-boxes-to-reach-1-it-earned-nothing-for-the-other-3-ports-ofte/122135512173462067",
+      "title_key": "ai cuts 120000 container shuffles a year at hamburg ...",
+      "url": "https://www.facebook.com/GoldmineManagement/posts/this-crane-moved-3-boxes-to-reach-1-it-earned-nothing-for-the-other-3-ports-ofte/122135512173462067",
+      "title": "AI Cuts 120000 Container Shuffles a Year at Hamburg ...",
+      "date": "2026-12-29T07:04:23.120009"
+    },
+    {
+      "url_key": "pasqualepillitteri.it/en/news/45583/mistral-launches-discovery-an-open-science-team-with-cern",
+      "title_key": "mistral launches discovery, an open science team with cern and cnrs",
+      "url": "https://pasqualepillitteri.it/en/news/45583/mistral-launches-discovery-an-open-science-team-with-cern",
+      "title": "Mistral launches Discovery, an open science team with CERN and CNRS",
+      "date": "2026-12-29T07:04:23.120009"
+    },
+    {
+      "url_key": "projetcelsius.com/en/blog/mistral-vibe",
+      "title_key": "mistral's vibe, formerly le chat: pricing, models and review",
+      "url": "https://projetcelsius.com/en/blog/mistral-vibe",
+      "title": "Mistral's Vibe, formerly Le Chat: pricing, models and review",
+      "date": "2026-12-29T07:04:23.120009"
     }
   ],
   "words": [
-    {
-      "word": "event sourcing",
-      "date": "2026-11-13T07:04:22.705962"
-    },
-    {
-      "word": "hashing",
-      "date": "2026-11-14T07:02:41.885594"
-    },
     {
       "word": "service mesh",
       "date": "2026-11-15T07:06:51.293327"
@@ -1466,19 +1437,13 @@
     {
       "word": "homomorphic encryption",
       "date": "2026-12-28T07:03:37.668309"
+    },
+    {
+      "word": "zero‑trust architecture",
+      "date": "2026-12-29T07:04:23.120009"
     }
   ],
   "quotes": [
-    {
-      "text": "We always overestimate the change that will occur in the next two years and underestimate the change that will occur in the next ten.",
-      "author": "Bill Gates",
-      "date": "2026-11-13T07:04:22.705962"
-    },
-    {
-      "text": "The biggest risk is not taking any risk.",
-      "author": "Mark Zuckerberg",
-      "date": "2026-11-14T07:02:41.885594"
-    },
     {
       "text": "Artificial intelligence is the new electricity.",
       "author": "Andrew Ng",
@@ -1698,7 +1663,12 @@
       "text": "The power of the Web is in its universality.",
       "author": "Tim Berners-Lee",
       "date": "2026-12-28T07:03:37.668309"
+    },
+    {
+      "text": "The most valuable commodity I know of is information.",
+      "author": "Bill Gates",
+      "date": "2026-12-29T07:04:23.120009"
     }
   ],
-  "last_sent_date": "2026-12-28"
+  "last_sent_date": "2026-12-29"
 }
