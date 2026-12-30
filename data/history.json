@@ -1259,6 +1259,27 @@
       "url": "https://projetcelsius.com/en/blog/mistral-vibe",
       "title": "Mistral's Vibe, formerly Le Chat: pricing, models and review",
       "date": "2026-12-29T07:04:23.120009"
+    },
+    {
+      "url_key": "systems-analysis.ru/int/mistral_ai_(es)",
+      "title_key": "mistral ai: grandes modelos lingüísticos (llm)",
+      "url": "https://systems-analysis.ru/int/Mistral_AI_(ES)",
+      "title": "Mistral AI: Grandes Modelos Lingüísticos (LLM)",
+      "date": "2026-12-30T07:04:10.737974"
+    },
+    {
+      "url_key": "namu.wiki/w/mistral%20ai",
+      "title_key": "mistral ai - 나무위키",
+      "url": "https://namu.wiki/w/Mistral%20AI?from=%EB%AF%B8%EC%8A%A4%ED%8A%B8%EB%9E%84+AI",
+      "title": "Mistral AI - 나무위키",
+      "date": "2026-12-30T07:04:10.737974"
+    },
+    {
+      "url_key": "jawlah.co/en/70655",
+      "title_key": "cyberattack targets mistral ai and threatens to expose customer code and data via vibe | jawlah",
+      "url": "https://jawlah.co/en/70655",
+      "title": "Cyberattack targets Mistral AI and threatens to expose customer code and data via Vibe | Jawlah",
+      "date": "2026-12-30T07:04:10.737974"
     }
   ],
   "words": [
@@ -1441,6 +1462,10 @@
     {
       "word": "zero‑trust architecture",
       "date": "2026-12-29T07:04:23.120009"
+    },
+    {
+      "word": "hypervisor",
+      "date": "2026-12-30T07:04:10.737974"
     }
   ],
   "quotes": [
@@ -1668,7 +1693,12 @@
       "text": "The most valuable commodity I know of is information.",
       "author": "Bill Gates",
       "date": "2026-12-29T07:04:23.120009"
+    },
+    {
+      "text": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
+      "author": "Steve Jobs",
+      "date": "2026-12-30T07:04:10.737974"
     }
   ],
-  "last_sent_date": "2026-12-29"
+  "last_sent_date": "2026-12-30"
 }
