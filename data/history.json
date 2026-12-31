@@ -1,27 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "jobs.cmacgm-group.com/cmacgm/job/ai-deployment-strategist-agent-builder/593209-en_gb",
-      "title_key": "ai deployment strategist - agent builder job details | cma cgm",
-      "url": "https://jobs.cmacgm-group.com/CMACGM/job/AI-Deployment-Strategist-Agent-Builder/593209-en_GB",
-      "title": "AI Deployment Strategist - Agent Builder Job Details | CMA CGM",
-      "date": "2026-10-31T07:05:59.941178"
-    },
-    {
-      "url_key": "desmoinesregister.com/press-release/story/145787/luggagetoship-com-wins-2026-inc-power-partner-award-for-ai-powered-travel-and-luggage-shipping-innovation",
-      "title_key": "luggagetoship.com wins 2026 inc. power partner award for ai-powered travel and luggage shipping innovation - the des moines register",
-      "url": "https://www.desmoinesregister.com/press-release/story/145787/luggagetoship-com-wins-2026-inc-power-partner-award-for-ai-powered-travel-and-luggage-shipping-innovation",
-      "title": "LuggageToShip.com Wins 2026 Inc. Power Partner Award for AI-Powered Travel and Luggage Shipping Innovation - The Des Moines Register",
-      "date": "2026-10-31T07:05:59.941178"
-    },
-    {
-      "url_key": "prologis.com/insights-news/press-releases/2027-supply-chain-outlook-fast-delivery-energy-define-logistics",
-      "title_key": "2027 supply chain outlook: fast delivery & energy define logistics networks | october 28, 2026 | prologis",
-      "url": "https://www.prologis.com/insights-news/press-releases/2027-supply-chain-outlook-fast-delivery-energy-define-logistics",
-      "title": "2027 Supply Chain Outlook: Fast Delivery & Energy Define Logistics Networks | October 28, 2026 | Prologis",
-      "date": "2026-10-31T07:05:59.941178"
-    },
-    {
       "url_key": "fr.indeed.com/q-ml-consulting-emplois.html",
       "title_key": "ml consulting : plus de 50 emplois (30 octobre 2026)",
       "url": "https://fr.indeed.com/q-ml-consulting-emplois.html",
@@ -1280,13 +1259,30 @@
       "url": "https://jawlah.co/en/70655",
       "title": "Cyberattack targets Mistral AI and threatens to expose customer code and data via Vibe | Jawlah",
       "date": "2026-12-30T07:04:10.737974"
+    },
+    {
+      "url_key": "instagram.com/p/dhxzn1znfwc",
+      "title_key": "shift the culture on instagram: \"mistral ai, founded in 2023, launched mistral discovery on dec 22, 2026: a new research team pairing…\"",
+      "url": "https://www.instagram.com/p/DhXZN1ZnfWC",
+      "title": "Shift The Culture on Instagram: \"Mistral AI, founded in 2023, launched Mistral Discovery on Dec 22, 2026: a new research team pairing…\"",
+      "date": "2026-12-31T07:04:21.181212"
+    },
+    {
+      "url_key": "shattered.io/fr/mistral-discovery-unite-science-mistral-ai-cern-cnrs-inria-modeles-ouverts",
+      "title_key": "mistral discovery : 12 scientifiques, cern et cnrs",
+      "url": "https://shattered.io/fr/mistral-discovery-unite-science-mistral-ai-cern-cnrs-inria-modeles-ouverts",
+      "title": "Mistral Discovery : 12 scientifiques, CERN et CNRS",
+      "date": "2026-12-31T07:04:21.181212"
+    },
+    {
+      "url_key": "x.com/alert_invest/status/2136846889957945679",
+      "title_key": "alert invest on x: \"everyone talks about mistral as the european ai leader. but they already abandoned the frontier mode…\"",
+      "url": "https://x.com/alert_invest/status/2136846889957945679",
+      "title": "Alert Invest on X: \"Everyone talks about Mistral as the European AI leader. But they already abandoned the frontier mode…\"",
+      "date": "2026-12-31T07:04:21.181212"
     }
   ],
   "words": [
-    {
-      "word": "service mesh",
-      "date": "2026-11-15T07:06:51.293327"
-    },
     {
       "word": "backpropagation",
       "date": "2026-11-16T07:06:42.113078"
@@ -1466,14 +1462,13 @@
     {
       "word": "hypervisor",
       "date": "2026-12-30T07:04:10.737974"
+    },
+    {
+      "word": "containerization",
+      "date": "2026-12-31T07:04:21.181212"
     }
   ],
   "quotes": [
-    {
-      "text": "Artificial intelligence is the new electricity.",
-      "author": "Andrew Ng",
-      "date": "2026-11-15T07:06:51.293327"
-    },
     {
       "text": "The only way to predict the future is to create it.",
       "author": "Peter Drucker",
@@ -1698,7 +1693,12 @@
       "text": "Your work is going to fill a large part of your life, and the only way to be truly satisfied is to do what you believe is great work.",
       "author": "Steve Jobs",
       "date": "2026-12-30T07:04:10.737974"
+    },
+    {
+      "text": "The biggest risk is not taking any risk.",
+      "author": "Mark Zuckerberg",
+      "date": "2026-12-31T07:04:21.181212"
     }
   ],
-  "last_sent_date": "2026-12-30"
+  "last_sent_date": "2026-12-31"
 }
