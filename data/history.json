@@ -1,48 +1,6 @@
 {
   "seen": [
     {
-      "url_key": "fr.indeed.com/q-field-operator-emplois.html",
-      "title_key": "field operator : plus de 200 emplois (29 octobre 2026)",
-      "url": "https://fr.indeed.com/q-field-operator-emplois.html?vjk=6c37db84db389acc",
-      "title": "Field Operator : plus de 200 emplois (29 octobre 2026)",
-      "date": "2026-11-02T07:05:46.987750"
-    },
-    {
-      "url_key": "usine-digitale.fr/intelligence-artificielle/mistral-ai/mistral-ai-va-donner-a-orange-cyberdefense-un-acces-anticipe-a-une-variante-de-mistral-large-4-optimisee-pour-la-cybersecurite.6yks4kt6nfbgfpfgacs6vxydiy.html",
-      "title_key": "mistral ai va donner à orange cyberdefense un accès anticipé à une variante de mistral large 4 optimisée pour la cybersécurité",
-      "url": "https://www.usine-digitale.fr/intelligence-artificielle/mistral-ai/mistral-ai-va-donner-a-orange-cyberdefense-un-acces-anticipe-a-une-variante-de-mistral-large-4-optimisee-pour-la-cybersecurite.6YKS4KT6NFBGFPFGACS6VXYDIY.html",
-      "title": "Mistral AI va donner à Orange Cyberdefense un accès anticipé à une variante de Mistral Large 4 optimisée pour la cybersécurité",
-      "date": "2026-11-02T07:05:46.987750"
-    },
-    {
-      "url_key": "container-mag.com/update/cma-cgm-launches-weekly-108-teu-block-train-from-mombasa-to--mvsulb99",
-      "title_key": "cma cgm launches weekly 108-teu block train from mombasa to nairobi-embakasi depot",
-      "url": "https://container-mag.com/update/cma-cgm-launches-weekly-108-teu-block-train-from-mombasa-to--mvsulb99",
-      "title": "CMA CGM launches weekly 108-teu block train from Mombasa to Nairobi-Embakasi depot",
-      "date": "2026-11-02T07:05:46.987750"
-    },
-    {
-      "url_key": "thetius.com/what-changes-when-ai-moves-from-assistant-to-agent",
-      "title_key": "what changes when ai moves from assistant to agent - thetius",
-      "url": "https://thetius.com/what-changes-when-ai-moves-from-assistant-to-agent",
-      "title": "What Changes When AI Moves From Assistant to Agent - Thetius",
-      "date": "2026-11-03T07:05:31.467040"
-    },
-    {
-      "url_key": "openai.com/index/helping-websites-express-ai-training-preferences",
-      "title_key": "making it easier for websites to express ai training preferences | openai",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "title": "Making it easier for websites to express AI training preferences | OpenAI",
-      "date": "2026-11-03T07:05:31.467040"
-    },
-    {
-      "url_key": "cnbc.com/2026/11/01/ai-investments-company-earnings.html",
-      "title_key": "ai investments start to pay off in company earnings",
-      "url": "https://www.cnbc.com/2026/11/01/ai-investments-company-earnings.html",
-      "title": "AI investments start to pay off in company earnings",
-      "date": "2026-11-03T07:05:31.467040"
-    },
-    {
       "url_key": "finance.yahoo.com/technology/ai/articles/windward-expands-maritime-visual-intelligence-065700488.html",
       "title_key": "windward expands into maritime visual intelligence with acquisition of azimut.ai",
       "url": "https://finance.yahoo.com/technology/ai/articles/windward-expands-maritime-visual-intelligence-065700488.html",
@@ -1280,13 +1238,30 @@
       "url": "https://www.boursedirect.fr/fr/actualites/categorie/economie/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-afp-c5f9ba444cab7263aef86c76a627b3d7c4c049f5",
       "title": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
       "date": "2027-01-01T07:04:22.502132"
+    },
+    {
+      "url_key": "cma-cgm.com/local/martinique/news/745/situation-des-navires-s53-a-s03",
+      "title_key": "situation des navires s53 à s03",
+      "url": "https://www.cma-cgm.com/local/martinique/news/745/situation-des-navires-s53-a-s03",
+      "title": "Situation des navires S53 à S03",
+      "date": "2027-01-02T07:07:10.670337"
+    },
+    {
+      "url_key": "stockanalysis.com/private/mistral-ai",
+      "title_key": "mistral ai stock price, valuation & news",
+      "url": "https://stockanalysis.com/private/mistral-ai",
+      "title": "Mistral AI Stock Price, Valuation & News",
+      "date": "2027-01-02T07:07:10.670337"
+    },
+    {
+      "url_key": "facebook.com/vshiplogistics.trading/posts/market-update-t%e1%bb%ab-11-maersk-%c4%91i%e1%bb%81u-ch%e1%bb%89nh-ph%e1%bb%a5-ph%c3%ad-%c4%91i-oman-cma-cgm-t%c4%83ng-c%c6%b0%e1%bb%9bc-t%e1%bb%ab-ch%c3%a2u/1830571212411741",
+      "title_key": "vship logistics & trading on facebook: \"market update | từ 1/1, maersk điều chỉnh phụ phí đi oman, cma cgm tăng cước từ châu á đi địa trung …\"",
+      "url": "https://www.facebook.com/VSHIPLOGISTICS.TRADING/posts/market-update-t%E1%BB%AB-11-maersk-%C4%91i%E1%BB%81u-ch%E1%BB%89nh-ph%E1%BB%A5-ph%C3%AD-%C4%91i-oman-cma-cgm-t%C4%83ng-c%C6%B0%E1%BB%9Bc-t%E1%BB%AB-ch%C3%A2u/1830571212411741",
+      "title": "VSHIP Logistics & Trading on Facebook: \"MARKET UPDATE | Từ 1/1, Maersk điều chỉnh phụ phí đi Oman, CMA CGM tăng cước từ châu Á đi Địa Trung …\"",
+      "date": "2027-01-02T07:07:10.670337"
     }
   ],
   "words": [
-    {
-      "word": "caching",
-      "date": "2026-11-18T07:02:59.373158"
-    },
     {
       "word": "pipeline",
       "date": "2026-11-19T07:04:24.056295"
@@ -1462,14 +1437,13 @@
     {
       "word": "microcode",
       "date": "2027-01-01T07:04:22.502132"
+    },
+    {
+      "word": "event sourcing",
+      "date": "2027-01-02T07:07:10.670337"
     }
   ],
   "quotes": [
-    {
-      "text": "Any sufficiently advanced technology is indistinguishable from magic.",
-      "author": "Arthur C. Clarke",
-      "date": "2026-11-18T07:02:59.373158"
-    },
     {
       "text": "Stay hungry, stay foolish.",
       "author": "Steve Jobs",
@@ -1689,7 +1663,12 @@
       "text": "Technology should empower people, not replace them.",
       "author": "Tim Cook",
       "date": "2027-01-01T07:04:22.502132"
+    },
+    {
+      "text": "Any sufficiently advanced technology is indistinguishable from magic.",
+      "author": "Arthur C. Clarke",
+      "date": "2027-01-02T07:07:10.670337"
     }
   ],
-  "last_sent_date": "2027-01-01"
+  "last_sent_date": "2027-01-02"
 }
